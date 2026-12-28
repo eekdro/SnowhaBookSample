@@ -1,0 +1,21 @@
+﻿4장 파이프 잇기 예제 자료
+
+images/ : 게임에 바로 넣는 그림 (webp). 칸 번호는 왼쪽 위 0번부터
+  pipe.webp          360x240  가로 3칸 x 세로 2칸 (0 일자, 1 꺾임, 2 세 갈래, 3~5 물이 찬 모습)
+  faucet.webp        190x161  수도꼭지
+  flower_dry.webp    180x262  시든 꽃
+  flower_bloom.webp  180x321  핀 꽃
+  lock.webp           90x116  자물쇠
+  star.webp          130x126  별
+  bg.webp            720x1280 배경
+sheets/ : 자르기 연습용 원본 셀 시트 (투명 배경)
+
+sounds/ : 효과음과 배경음 (m4a)
+  click.m4a    버튼
+  rotate.m4a   파이프를 돌릴 때
+  water.m4a    물이 이어졌을 때
+  star.m4a     별이 켜질 때
+  win.m4a      클리어
+  bgm.m4a      배경음
+
+사용 조건 : 이 묶음의 자료(그림, 소리, 글, 코드)는 모두 내 게임에 넣어 쓰고, 그 게임을 공개해도 됩니다. 광고를 붙이거나 파는 게임도 됩니다

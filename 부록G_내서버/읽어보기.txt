@@ -1,0 +1,14 @@
+부록 G. 내 서버에 게임 올리기 자료
+
+nginx_mygame.conf       Nginx 설정 예시. server_name 을 내 도메인으로 바꾼다.
+make-server-copy.mjs    서버에 올릴 사본을 만드는 도구 (Node.js 필요). 게임 폴더 옆에 두고 쓴다.
+
+  node make-server-copy.mjs 게임폴더 --test    테스트 서버에 연결된 사본 (게임폴더_servertest)
+  node make-server-copy.mjs 게임폴더           운영 서버에 연결된 사본 (게임폴더_server)
+
+- 원본 폴더는 고치지 않습니다. 이미 사본이 있으면 멈춥니다.
+- CLAUDE.md, AGENTS.md, .mcp.json, server.txt, tools 폴더는 사본에 들어가지 않습니다.
+- Server Secret 은 어디에도 넣지 않습니다.
+- 서버를 빌리면 요금이 나옵니다. 멈추기만 해서는 요금이 그치지 않으니, 그만 쓸 때는 삭제합니다.
+
+사용 조건 : 이 묶음의 자료(그림, 소리, 글, 코드)는 모두 내 게임에 넣어 쓰고, 그 게임을 공개해도 됩니다. 광고를 붙이거나 파는 게임도 됩니다

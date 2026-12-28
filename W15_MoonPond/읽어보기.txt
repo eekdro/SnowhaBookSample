@@ -1,0 +1,29 @@
+﻿15장 제작, 출시, 운영 예제 자료 (달빛 낚시터 완성본)
+
+images/              : 게임에 넣는 그림. 프로젝트의 Resources 폴더에 넣는다
+sounds/              : 효과음과 배경음. 쓰는 때는 아래에
+sheets/              : 자르기 연습용 원본 셀 시트 (투명 배경)
+Modules/Pond.js      : 규칙과 숫자. 빠른 낚싯줄(FAST)이 더해졌다
+Modules/Option.js    : 배경음과 효과음을 켜고 끄고, 고른 것을 적어 두는 코드
+Data/String.json     : 번역표 (한국어, 영어, 일본어)
+Papers/              : 화면 일곱 개의 코드. Pause.js 는 일시 정지, Setting.js 는 설정 화면이다. 막힐 때 참고한다
+Snowha.js            : 다른 탭으로 가거나 인터넷이 끊기면 멈추는 코드(맨 아래), 저장한 소리 설정을 읽는 코드(Init). 내 프로젝트의 파일을 덮어쓰지 말고 참고만 한다
+점검표.txt           : 올리기 전에 채운다. 다른 사람에게 부탁하면 더 좋다
+portfolio/           : 포트폴리오 예시. portfolio.html 을 브라우저로 연다
+tools/check-pond.mjs : 기본 줄과 빠른 줄의 점수를 견준다. 이 폴더에서 node tools/check-pond.mjs
+
+Comm.js 는 넣지 않았다. 게임마다 키가 다르므로 15.2 의 프롬프트로 만든다.
+
+그림 (칸 번호는 왼쪽 위 0번부터)
+  bg.webp       720x1280 밤하늘과 물속 배경
+  raccoon.webp  1024x512 가로 2칸 (0 물속을 봄, 1 기뻐함)
+  fish.webp     768x184  가로 3칸 (0 작은, 1 중간, 2 큰 물고기. 오른쪽을 본다)
+  icons.webp    512x256  가로 2칸 (0 코인, 1 빠른 낚싯줄)
+
+소리를 쓰는 때
+  splash.m4a   줄이 물에 들어갈 때
+  miss.m4a     빈손으로 올라올 때
+  bgm.m4a      배경음
+  click.m4a    버튼
+  pop.m4a      물고기가 걸렸을 때
+  win.m4a      결과 화면

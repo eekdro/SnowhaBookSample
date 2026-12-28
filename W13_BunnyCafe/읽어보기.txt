@@ -1,0 +1,38 @@
+﻿13장 토끼 디저트 가게 예제 자료
+
+guide_iso.png  : 쿼터뷰 안내 그림. 이미지 AI에 그림을 부탁할 때마다 함께 붙인다
+iso_rule.txt   : 쿼터뷰 필수 프롬프트 (13.2). 줄이지 말고 그대로 붙여 넣고, 그 뒤에 그리고 싶은 것을 한 줄 쓴다
+images/        : 게임에 바로 넣는 그림. 파일마다 무엇인지는 아래에
+sheets/        : 자르기 연습용 원본 그림 (투명 배경)
+sounds/        : 효과음과 배경음. 쓰는 때는 아래에
+check-shop.mjs : 1,000일 검사 도구. 게임의 tools 폴더에 넣고 Claude에게 "check-shop으로 가게를 검사해 줘"라고 말한다
+                 Modules/Shop.js 의 zShop, MENU, DAY 를 읽는다. 이름이 다르면 "check-shop.mjs가 돌아가게 이름을 맞춰 줘"라고 말한다
+
+그림 (칸 번호는 왼쪽 위 0번부터)
+  tiles.webp     560x184    가로 2칸 (0 크림색 바닥 블록, 1 딸기 우유색 바닥 블록). 윗면이 정확히 2:1
+  wall_l.webp    700x810    왼쪽 벽. 앞에서 본 그림을 기울인 것
+  wall_r.webp    700x810    오른쪽 벽
+  table.webp     208x205    테이블
+  stool.webp     150x163    의자
+  counter.webp   440x480    계산대
+  oven.webp      208x263    오븐
+  shelf.webp     190x315    선반
+  plant.webp     170x211    화분
+  gift.webp      180x275    선물 바구니
+  bunny.webp     1120x280   가로 4칸. 토끼 점원 (0 서기, 1 쟁반 들고 걷기, 2 뒷모습, 3 만세)
+  guests.webp    1024x768   가로 4칸 x 세로 3칸. 곰, 고양이, 오리 (0 걷기, 1 앉기, 2 먹기, 3 뒷모습)
+  foods.webp     600x400    가로 3칸 x 세로 2칸. (0 하트 쿠키, 1 딸기 우유, 2 딸기 케이크, 3 코인, 4 하트, 5 화난 구름)
+  tray.webp      190x190    쟁반
+  panel.webp     640x720    판넬
+  card.webp      216x224    메뉴 카드
+  btn_pink.webp  300x100    분홍 버튼
+  btn_mint.webp  300x100    민트 버튼
+  bg_play.webp   720x1280   영업 화면 배경
+  bg_title.webp  720x1280   시작 화면 배경
+
+소리를 쓰는 때
+  coin.m4a     디저트를 팔 때
+  bgm.m4a      배경음 (피아노 왈츠)
+  click.m4a    버튼
+  pop.m4a      디저트가 다 되었을 때, 손님에게 내줄 때
+  win.m4a      하루가 끝났을 때, 가게를 꾸몄을 때

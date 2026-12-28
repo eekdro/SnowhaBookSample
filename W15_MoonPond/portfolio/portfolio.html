@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>달빛 낚시터 · 포트폴리오</title>
+<style>
+:root{--d:#1c2a5a;--b:#3f63c9;--o:#e2661f}*{box-sizing:border-box;margin:0}body{font:17px/1.65 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#222b45;background:#fff}
+header{background:var(--d);color:#fff;padding:52px 24px 44px}main,header>div{max-width:860px;margin:0 auto}h1{font-size:44px;line-height:1.2}header p{margin-top:10px;font-size:19px;color:#d5def8}
+.play{display:inline-block;margin-top:22px;background:var(--o);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:12px}main{padding:12px 24px 60px}h2{color:var(--d);font-size:25px;margin:38px 0 12px}img{width:100%;height:auto;border-radius:12px;display:block}
+small{color:#5a6687;display:block;margin-top:6px;font-size:15px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #d9e0f2;vertical-align:top}th{width:23%;color:var(--b)}ul{padding-left:22px}
+</style></head><body>
+<header><div><h1>달빛 낚시터</h1><p>아기 너구리가 때맞춰 낚싯줄을 내려 달빛 물고기를 잡는 게임</p><a class="play" href="#">플레이하기 (서비스 주소를 넣는 곳)</a></div></header>
+<main>
+<h2>어떤 게임인가</h2><p>40초 동안 지나가는 물고기를 보고 줄을 내립니다. 깊을수록 작고 빠르지만 점수가 큽니다. 이번 주 순위를 겨루고, 코인을 모아 줄을 빨리 감는 도구를 삽니다.</p>
+<img src="images/pond_done.webp" alt="제목, 낚시, 잡은 순간, 결과 화면" style="margin-top:16px">
+<h2>가장 어려웠던 문제</h2>
+<table><tr><th>문제</th><td>처음 시험판은 아무 때나 눌러도 점수가 비슷했다. 막 누르면 1,558점, 보고 누르면 1,743점.</td></tr><tr><th>한 일</th><td>물고기를 작게 하고 줄을 느리게 했다. 규칙만 떼어 1,000판씩 돌려 비교했다.</td></tr><tr><th>결과</th><td>500점과 815점. 보고 누르는 사람이 63% 더 받는다.</td></tr></table>
+<img src="images/pond_proto.webp" alt="회색 상자로 만든 시험판" style="margin-top:16px"><small>그림을 그리기 전에 회색 상자로 재미부터 확인했다</small>
+<h2>내가 한 일과 AI가 한 일</h2>
+<table><tr><th>내가 한 일</th><td>기획, 규칙과 숫자 정하기, 서버 설정표, 그림 고르기, 시험과 고치기</td></tr><tr><th>AI가 한 일</th><td>코드 쓰기(Claude Code), 그림 만들기(Codex), 검사 도구 만들기</td></tr></table>
+<h2>쓴 도구</h2><ul><li>Snowha 엔진과 게임 서버: 랭킹, 퀘스트, 상점</li><li>Claude Code, Codex, Git</li></ul>
+</main></body></html>

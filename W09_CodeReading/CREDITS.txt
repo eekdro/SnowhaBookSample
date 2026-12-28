@@ -1,0 +1,14 @@
+﻿9장 코드 문법 읽기 · 그림과 소리의 출처
+
+출처를 적어 둔 기록입니다. 이 파일이 없어도 게임은 똑같이 만들어지고 돌아갑니다.
+
+[그림]
+  얼음 타일은 Claude 가 코드(SVG)로 그림. 나머지는 Codex 이미지 생성 (2026-12-24) 후 배경 제거, 자르기, 크기 줄이기
+
+[소리]
+  click.m4a    "SFX UI Button Click" by suntemple  https://freesound.org/s/253168/
+  pop.m4a      "Pop 01" by LilMati  https://freesound.org/s/506546/
+  win.m4a      "Game Success Fanfare Short" by el_boss  https://freesound.org/s/677858/
+               freesound.org 의 CC0 1.0 소리. 출처를 적지 않아도 되지만 기록으로 남김
+
+사용 조건 : 이 묶음의 자료(그림, 소리, 글, 코드)는 모두 내 게임에 넣어 쓰고, 그 게임을 공개해도 됩니다. 광고를 붙이거나 파는 게임도 됩니다

@@ -1,0 +1,23 @@
+﻿19장 리틀 얼라이브 예제 자료
+
+마법사, 괴물, 나무 그림은 없습니다. 모두 코드로 만든 도형으로 그립니다.
+
+images/         : 버튼과 강화 카드의 그림
+sounds/         : 효과음과 배경음. 쓰는 때는 아래에
+check-field.mjs : 60판 검사 도구. 게임의 tools 폴더에 넣고 Claude에게 "check-field로 난이도를 검사해 줘"라고 말한다
+                  Modules/Field.js 의 zField, TIME, RADIUS 를 읽는다. 이름이 다르면 "check-field.mjs가 돌아가게 이름을 맞춰 줘"라고 말한다
+
+three.js (MIT 라이선스) 는 게임이 켜질 때 esm.sh 에서 0.170.0 버전을 받아 온다
+
+그림 (칸 번호는 왼쪽 위 0번부터)
+  btn_gold.webp  300x100    노란 버튼
+  btn_violet.webp300x100    보라 버튼
+  icons.webp     800x160    가로 5칸 (0 하트, 1 빈 하트, 2 힘센 별, 3 빠른 별, 4 별 하나 더)
+
+소리를 쓰는 때
+  star.m4a     보석을 주울 때
+  hurt.m4a     맞았을 때
+  bgm.m4a      배경음
+  click.m4a    버튼
+  pop.m4a      괴물을 쫓아냈을 때
+  win.m4a      레벨이 올랐을 때, 끝까지 버텼을 때
