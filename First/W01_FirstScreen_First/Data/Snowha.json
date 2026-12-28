@@ -1,0 +1,57 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "WhiteBoxStroke": 4,
+  "Paper": [
+    {
+      "Name": "MainUI",
+      "x": 0,
+      "y": 0,
+      "Visible": true,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "",
+      "UseScissor": false,
+      "ClipRect": [0, 0, 720, 1280],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [0, 0, 0, 0],
+      "BlockInput": false,
+      "Obj": [
+        { "Name": "Bg", "x": 0, "y": 0, "Rotation": 0, "Frame": 0, "width": 720, "height": 1280, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 6, "Color": [0.53, 0.81, 0.98, 1], "Radius": 0 },
+        { "Name": "TxtTitle", "x": 40, "y": 260, "Rotation": 0, "Frame": 0, "width": 640, "height": 130, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "BtnTap", "x": 185, "y": 580, "Rotation": 0, "Frame": 0, "width": 350, "height": 120, "Visible": true, "ResIdx": 0, "Click": 7, "ObjectType": 6, "Color": [1, 0.55, 0.25, 1], "Radius": 60 },
+        { "Name": "TxtTap", "x": 185, "y": 600, "Rotation": 0, "Frame": 0, "width": 350, "height": 80, "Visible": true, "ResIdx": 1, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 }
+      ]
+    }
+  ],
+  "Group": [],
+  "ResImage": [],
+  "ResVideo": [],
+  "ResPack": [],
+  "ResText": [
+    { "Text": "나의 첫 게임", "StyleIndex": 0, "LineHeight": 130, "MaxLine": 1 },
+    { "Text": "눌러 보세요", "StyleIndex": 1, "LineHeight": 80, "MaxLine": 1 }
+  ],
+  "ResTextStyle": [
+    {
+      "Name": "Title", "Font": "bold 96px sans-serif", "TextBaseline": "middle", "TextAlign": "center",
+      "FillStyle": "#ffffff", "StrokeStyle": "#1d4e89", "StrokeWidth": 8,
+      "ShadowColor": "rgba(0,0,0,0.35)", "ShadowBlur": 6, "ShadowOffsetX": 0, "ShadowOffsetY": 6,
+      "GradientType": 0, "GradientColors": [], "GradientColorsPos": []
+    },
+    {
+      "Name": "Button", "Font": "bold 52px sans-serif", "TextBaseline": "middle", "TextAlign": "center",
+      "FillStyle": "#ffffff", "StrokeStyle": "#a8431a", "StrokeWidth": 4,
+      "ShadowColor": "rgba(0,0,0,0)", "ShadowBlur": 0, "ShadowOffsetX": 0, "ShadowOffsetY": 0,
+      "GradientType": 0, "GradientColors": [], "GradientColorsPos": []
+    }
+  ],
+  "ResInputStyle": [],
+  "ResInput": [],
+  "ResSound": [],
+  "ResFont": [],
+  "ResParticle": []
+}

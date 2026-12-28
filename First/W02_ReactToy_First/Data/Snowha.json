@@ -1,0 +1,70 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "WhiteBoxStroke": 4,
+  "Paper": [
+    {
+      "Name": "Title", "x": 0, "y": 0, "Visible": true, "UseKey": false, "UseMouse": true, "Direction": 0, "Movement": 0,
+      "Parent": "", "UseScissor": false, "ClipRect": [0, 0, 720, 1280], "ScrollType": 0, "ScrollBar": false, "BackColor": [0, 0, 0, 0], "BlockInput": false,
+      "Obj": [
+        { "Name": "Bg", "x": 0, "y": 0, "Rotation": 0, "Frame": 0, "width": 720, "height": 1280, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 6, "Color": [0.55, 0.78, 0.95, 1], "Radius": 0 },
+        { "Name": "TitleText", "x": 0, "y": 170, "Rotation": 0, "Frame": 0, "width": 720, "height": 120, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "Hero", "x": 180, "y": 340, "Rotation": 0, "Frame": 0, "width": 360, "height": 360, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 0, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "Desc", "x": 0, "y": 750, "Rotation": 0, "Frame": 0, "width": 720, "height": 60, "Visible": true, "ResIdx": 1, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "BtnStart", "x": 190, "y": 940, "Rotation": 0, "Frame": 0, "width": 340, "height": 110, "Visible": true, "ResIdx": 0, "Click": 7, "ObjectType": 6, "Color": [1, 0.55, 0.2, 1], "Radius": 55 },
+        { "Name": "BtnStartText", "x": 190, "y": 940, "Rotation": 0, "Frame": 0, "width": 340, "height": 110, "Visible": true, "ResIdx": 2, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 }
+      ]
+    },
+    {
+      "Name": "Play", "x": 0, "y": 0, "Visible": false, "UseKey": false, "UseMouse": true, "Direction": 0, "Movement": 0,
+      "Parent": "", "UseScissor": false, "ClipRect": [0, 0, 720, 1280], "ScrollType": 0, "ScrollBar": false, "BackColor": [0, 0, 0, 0], "BlockInput": false,
+      "Obj": [
+        { "Name": "Bg", "x": 0, "y": 0, "Rotation": 0, "Frame": 0, "width": 720, "height": 1280, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 6, "Color": [0.6, 0.88, 0.65, 1], "Radius": 0 },
+        { "Name": "CountText", "x": 0, "y": 150, "Rotation": 0, "Frame": 0, "width": 720, "height": 100, "Visible": true, "ResIdx": 3, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "Hero", "x": 180, "y": 460, "Rotation": 0, "Frame": 0, "width": 360, "height": 360, "Visible": true, "ResIdx": 0, "Click": 1, "ObjectType": 0, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "Guide", "x": 0, "y": 900, "Rotation": 0, "Frame": 0, "width": 720, "height": 60, "Visible": true, "ResIdx": 4, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 }
+      ]
+    },
+    {
+      "Name": "Result", "x": 0, "y": 0, "Visible": false, "UseKey": false, "UseMouse": true, "Direction": 0, "Movement": 0,
+      "Parent": "", "UseScissor": false, "ClipRect": [0, 0, 720, 1280], "ScrollType": 0, "ScrollBar": false, "BackColor": [0, 0, 0, 0], "BlockInput": false,
+      "Obj": [
+        { "Name": "Bg", "x": 0, "y": 0, "Rotation": 0, "Frame": 0, "width": 720, "height": 1280, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 6, "Color": [1, 0.85, 0.5, 1], "Radius": 0 },
+        { "Name": "ResultTitle", "x": 0, "y": 190, "Rotation": 0, "Frame": 0, "width": 720, "height": 120, "Visible": true, "ResIdx": 5, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "Hero", "x": 180, "y": 360, "Rotation": 0, "Frame": 0, "width": 360, "height": 360, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 0, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "CountText", "x": 0, "y": 770, "Rotation": 0, "Frame": 0, "width": 720, "height": 100, "Visible": true, "ResIdx": 6, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "BtnRetry", "x": 190, "y": 930, "Rotation": 0, "Frame": 0, "width": 340, "height": 110, "Visible": true, "ResIdx": 0, "Click": 7, "ObjectType": 6, "Color": [1, 0.55, 0.2, 1], "Radius": 55 },
+        { "Name": "BtnRetryText", "x": 190, "y": 930, "Rotation": 0, "Frame": 0, "width": 340, "height": 110, "Visible": true, "ResIdx": 7, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "BtnTitle", "x": 190, "y": 1070, "Rotation": 0, "Frame": 0, "width": 340, "height": 110, "Visible": true, "ResIdx": 0, "Click": 7, "ObjectType": 6, "Color": [0.3, 0.5, 0.85, 1], "Radius": 55 },
+        { "Name": "BtnTitleText", "x": 190, "y": 1070, "Rotation": 0, "Frame": 0, "width": 340, "height": 110, "Visible": true, "ResIdx": 8, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 }
+      ]
+    }
+  ],
+  "ResImage": [
+    { "GroupName": "Characters", "Path": "Resources/Characters/", "Filename": "Hero.webp", "FrameX": 1, "FrameY": 1, "width": 360, "height": 360 }
+  ],
+  "ResVideo": [],
+  "ResSound": [],
+  "ResPack": [],
+  "ResText": [
+    { "Text": "고양이 Hero", "StyleIndex": 0, "LineHeight": 120, "MaxLine": 1 },
+    { "Text": "고양이를 10번 눌러 보세요!", "StyleIndex": 3, "LineHeight": 60, "MaxLine": 1 },
+    { "Text": "시작", "StyleIndex": 1, "LineHeight": 110, "MaxLine": 1 },
+    { "Text": "Count : 0 / 10", "StyleIndex": 2, "LineHeight": 100, "MaxLine": 1 },
+    { "Text": "고양이를 눌러요!", "StyleIndex": 3, "LineHeight": 60, "MaxLine": 1 },
+    { "Text": "클리어!", "StyleIndex": 0, "LineHeight": 120, "MaxLine": 1 },
+    { "Text": "Count : 10", "StyleIndex": 2, "LineHeight": 100, "MaxLine": 1 },
+    { "Text": "다시 하기", "StyleIndex": 1, "LineHeight": 110, "MaxLine": 1 },
+    { "Text": "타이틀로", "StyleIndex": 1, "LineHeight": 110, "MaxLine": 1 }
+  ],
+  "ResTextStyle": [
+    { "Name": "Title", "Font": "bold 80px sans-serif", "TextBaseline": "middle", "TextAlign": "center", "FillStyle": "#ffffff", "StrokeStyle": "#3c281e", "StrokeWidth": 6,
+      "ShadowColor": "#000000", "ShadowBlur": 0, "ShadowOffsetX": 0, "ShadowOffsetY": 0, "GradientType": 0, "GradientColors": [], "GradientColorsPos": [] },
+    { "Name": "Button", "Font": "bold 44px sans-serif", "TextBaseline": "middle", "TextAlign": "center", "FillStyle": "#ffffff", "StrokeStyle": "#000000", "StrokeWidth": 0,
+      "ShadowColor": "#000000", "ShadowBlur": 0, "ShadowOffsetX": 0, "ShadowOffsetY": 0, "GradientType": 0, "GradientColors": [], "GradientColorsPos": [] },
+    { "Name": "Count", "Font": "bold 64px sans-serif", "TextBaseline": "middle", "TextAlign": "center", "FillStyle": "#ffe066", "StrokeStyle": "#3c281e", "StrokeWidth": 5,
+      "ShadowColor": "#000000", "ShadowBlur": 0, "ShadowOffsetX": 0, "ShadowOffsetY": 0, "GradientType": 0, "GradientColors": [], "GradientColorsPos": [] },
+    { "Name": "Body", "Font": "bold 36px sans-serif", "TextBaseline": "middle", "TextAlign": "center", "FillStyle": "#3c281e", "StrokeStyle": "#000000", "StrokeWidth": 0,
+      "ShadowColor": "#000000", "ShadowBlur": 0, "ShadowOffsetX": 0, "ShadowOffsetY": 0, "GradientType": 0, "GradientColors": [], "GradientColorsPos": [] }
+  ]
+}

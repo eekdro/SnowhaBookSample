@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>Snowha Game</title>
+</head>
+<body>
+    <!-- 모든 프로젝트가 같은 Index.html 을 쓴다. 화면 구성/로딩은 SnowhaLoading.js, 프로젝트별 처리는 Snowha.js 에서 한다. -->
+    <!-- 엔진 위치와 버전. 게임 코드는 엔진을 "snowha/파일이름" 으로 import 한다. 엔진 버전을 바꿀 때는 v1 만 바꾼다. -->
+    <script type="importmap">{ "imports": { "snowha/": "https://console.snowha.com/SnowhaEngine/v1/" } }</script>
+    <script type="module">
+        import { StartGamePage } from "snowha/SnowhaLoading.js";
+        import { StartSnowha, DataFile } from "./Snowha.js";
+        StartGamePage(StartSnowha, DataFile, new URL("./", document.baseURI).href);
+    </script>
+</body>
+</html>

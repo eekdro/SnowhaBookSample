@@ -1,0 +1,1124 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "WhiteBoxStroke": 4,
+  "Paper": [
+    {
+      "Name": "Play",
+      "x": 0,
+      "y": 0,
+      "Visible": true,
+      "UseKey": true,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "",
+      "UseScissor": false,
+      "ClipRect": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "BlockInput": false,
+      "Obj": [
+        {
+          "Name": "Sky",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 380,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.18,
+            0.18,
+            0.18,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Moon",
+          "x": 560,
+          "y": 120,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 90,
+          "height": 90,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.55,
+            0.55,
+            0.55,
+            1
+          ],
+          "Radius": 45
+        },
+        {
+          "Name": "Water",
+          "x": 0,
+          "y": 380,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 900,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.3,
+            0.3,
+            0.3,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Bottom",
+          "x": 0,
+          "y": 1250,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 30,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.22,
+            0.22,
+            0.22,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Line",
+          "x": 358,
+          "y": 350,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 4,
+          "height": 10,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.85,
+            0.85,
+            0.85,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hook",
+          "x": 346,
+          "y": 394,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 28,
+          "height": 28,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.95,
+            0.95,
+            0.95,
+            1
+          ],
+          "Radius": 4
+        },
+        {
+          "Name": "Fish0",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Fish1",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Fish2",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Fish3",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Fish4",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Fish5",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Fish6",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Fish7",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "FishLabel0",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "FishLabel1",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 1,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "FishLabel2",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "FishLabel3",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 3,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "FishLabel4",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 4,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "FishLabel5",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 5,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "FishLabel6",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 6,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "FishLabel7",
+          "x": -200,
+          "y": 600,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 100,
+          "height": 50,
+          "Visible": false,
+          "ResIdx": 7,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Boat",
+          "x": 250,
+          "y": 330,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 56,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.5,
+            0.5,
+            0.5,
+            1
+          ],
+          "Radius": 14
+        },
+        {
+          "Name": "Raccoon",
+          "x": 316,
+          "y": 236,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 88,
+          "height": 96,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.68,
+            0.68,
+            0.68,
+            1
+          ],
+          "Radius": 30
+        },
+        {
+          "Name": "RaccoonLabel",
+          "x": 300,
+          "y": 266,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 120,
+          "height": 36,
+          "Visible": true,
+          "ResIdx": 8,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BoatLabel",
+          "x": 300,
+          "y": 340,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 120,
+          "height": 36,
+          "Visible": true,
+          "ResIdx": 9,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "TimeBox",
+          "x": 24,
+          "y": 24,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 84,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0,
+            0,
+            0,
+            0.35
+          ],
+          "Radius": 16
+        },
+        {
+          "Name": "TimeLabel",
+          "x": 24,
+          "y": 30,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 30,
+          "Visible": true,
+          "ResIdx": 10,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "TimeText",
+          "x": 24,
+          "y": 58,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 46,
+          "Visible": true,
+          "ResIdx": 11,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ScoreBox",
+          "x": 496,
+          "y": 24,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 84,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0,
+            0,
+            0,
+            0.35
+          ],
+          "Radius": 16
+        },
+        {
+          "Name": "ScoreLabel",
+          "x": 496,
+          "y": 30,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 30,
+          "Visible": true,
+          "ResIdx": 12,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ScoreText",
+          "x": 496,
+          "y": 58,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 46,
+          "Visible": true,
+          "ResIdx": 13,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "HintText",
+          "x": 160,
+          "y": 1180,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 400,
+          "height": 40,
+          "Visible": true,
+          "ResIdx": 14,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "PopText",
+          "x": 260,
+          "y": 200,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 60,
+          "Visible": false,
+          "ResIdx": 15,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "TapArea",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 1280,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 1,
+          "ObjectType": 4,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    },
+    {
+      "Name": "Result",
+      "x": 0,
+      "y": 0,
+      "Visible": false,
+      "UseKey": true,
+      "UseMouse": true,
+      "Direction": 5,
+      "Movement": 27,
+      "Parent": "",
+      "UseScissor": false,
+      "ClipRect": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0.6
+      ],
+      "BlockInput": true,
+      "Obj": [
+        {
+          "Name": "Panel",
+          "x": 110,
+          "y": 380,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 500,
+          "height": 520,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0.4,
+            0.4,
+            0.4,
+            1
+          ],
+          "Radius": 28
+        },
+        {
+          "Name": "TitleText",
+          "x": 110,
+          "y": 420,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 500,
+          "height": 90,
+          "Visible": true,
+          "ResIdx": 16,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ScoreLabel",
+          "x": 110,
+          "y": 530,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 500,
+          "height": 36,
+          "Visible": true,
+          "ResIdx": 17,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ScoreText",
+          "x": 110,
+          "y": 570,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 500,
+          "height": 90,
+          "Visible": true,
+          "ResIdx": 18,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "CountText",
+          "x": 110,
+          "y": 670,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 500,
+          "height": 36,
+          "Visible": true,
+          "ResIdx": 19,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BtnRetry",
+          "x": 200,
+          "y": 750,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 320,
+          "height": 100,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 7,
+          "ObjectType": 6,
+          "Color": [
+            0.7,
+            0.7,
+            0.7,
+            1
+          ],
+          "Radius": 24
+        },
+        {
+          "Name": "BtnRetryText",
+          "x": 200,
+          "y": 770,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 320,
+          "height": 60,
+          "Visible": true,
+          "ResIdx": 20,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    }
+  ],
+  "Group": [],
+  "ResImage": [],
+  "ResVideo": [],
+  "ResSound": [],
+  "ResPack": [],
+  "ResText": [
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10",
+      "StyleIndex": 3,
+      "LineHeight": 50,
+      "MaxLine": 1
+    },
+    {
+      "Text": "너구리",
+      "StyleIndex": 2,
+      "LineHeight": 36,
+      "MaxLine": 1
+    },
+    {
+      "Text": "배",
+      "StyleIndex": 2,
+      "LineHeight": 36,
+      "MaxLine": 1
+    },
+    {
+      "Text": "시간",
+      "StyleIndex": 2,
+      "LineHeight": 30,
+      "MaxLine": 1
+    },
+    {
+      "Text": "40",
+      "StyleIndex": 1,
+      "LineHeight": 46,
+      "MaxLine": 1
+    },
+    {
+      "Text": "점수",
+      "StyleIndex": 2,
+      "LineHeight": 30,
+      "MaxLine": 1
+    },
+    {
+      "Text": "0",
+      "StyleIndex": 1,
+      "LineHeight": 46,
+      "MaxLine": 1
+    },
+    {
+      "Text": "눌러서 줄 내리기",
+      "StyleIndex": 2,
+      "LineHeight": 40,
+      "MaxLine": 1
+    },
+    {
+      "Text": "+10",
+      "StyleIndex": 4,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "끝!",
+      "StyleIndex": 0,
+      "LineHeight": 90,
+      "MaxLine": 1
+    },
+    {
+      "Text": "점수",
+      "StyleIndex": 2,
+      "LineHeight": 36,
+      "MaxLine": 1
+    },
+    {
+      "Text": "0",
+      "StyleIndex": 0,
+      "LineHeight": 90,
+      "MaxLine": 1
+    },
+    {
+      "Text": "10점 0 · 20점 0 · 50점 0",
+      "StyleIndex": 2,
+      "LineHeight": 36,
+      "MaxLine": 1
+    },
+    {
+      "Text": "다시 하기",
+      "StyleIndex": 1,
+      "LineHeight": 60,
+      "MaxLine": 1
+    }
+  ],
+  "ResTextStyle": [
+    {
+      "Name": "Big",
+      "Font": "bold 72px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#ffffff",
+      "StrokeStyle": "#222222",
+      "StrokeWidth": 4,
+      "ShadowColor": "#000000",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Mid",
+      "Font": "bold 40px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#ffffff",
+      "StrokeStyle": "#222222",
+      "StrokeWidth": 3,
+      "ShadowColor": "#000000",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Small",
+      "Font": "bold 26px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#dddddd",
+      "StrokeStyle": "#222222",
+      "StrokeWidth": 0,
+      "ShadowColor": "#000000",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Fish",
+      "Font": "bold 24px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#222222",
+      "StrokeStyle": "#222222",
+      "StrokeWidth": 0,
+      "ShadowColor": "#000000",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Pop",
+      "Font": "bold 48px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#ffffff",
+      "StrokeStyle": "#222222",
+      "StrokeWidth": 4,
+      "ShadowColor": "#000000",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    }
+  ],
+  "ResInputStyle": [],
+  "ResInput": [],
+  "ResFont": [],
+  "ResParticle": []
+}

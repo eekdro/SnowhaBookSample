@@ -1,0 +1,18 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "BackgroundColor": "#5fb7e0",
+  "BackgroundPattern": "",
+  "LoadingColor": "#8fd8ff",
+  "LoadingImage": "",
+  "LoadingMinTime": 0,
+  "LoadingBar": "",
+  "LoadingBarBack": "",
+  "LoadingBarColor": "#ff7fb0",
+  "LoadingBarX": 160,
+  "LoadingBarY": 1080,
+  "LoadingBarWidth": 400,
+  "LoadingBarHeight": 24,
+  "LoadingBarBehind": false,
+  "HighResolution": true
+}

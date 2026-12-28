@@ -1,0 +1,8 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "BackgroundColor": "#1b1428",
+  "LoadingColor": "#2a1d3d",
+  "LoadingBarColor": "#ffd36b",
+  "HighResolution": true
+}

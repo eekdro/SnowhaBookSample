@@ -1,0 +1,157 @@
+{
+  "title": "축제 전날 밤",
+  "subtitle": "게임 동아리 이야기",
+  "scoreName": "마음 점수",
+
+  "cast": {
+    "yuri":  { "name": "유리", "color": [0.36, 0.74, 0.56, 1] },
+    "doyun": { "name": "도윤", "color": [0.93, 0.52, 0.24, 1] },
+    "guest": { "name": "손님", "color": [0.58, 0.45, 0.85, 1] }
+  },
+  "faces": { "smile": 0, "worry": 1, "joy": 2 },
+
+  "start": "start",
+
+  "scenes": {
+    "start": {
+      "place": "밤 11시 · 동아리방",
+      "bg": "club",
+      "tint": [0.85, 0.82, 0.95, 1],
+      "cast": ["yuri", "doyun"],
+      "lines": [
+        { "who": "narr", "text": "축제 전날 밤, 동아리방에는 유리와 도윤만 남았다." },
+        { "who": "doyun", "face": "worry", "text": "유리야, 보스전에서 게임이 멈춰." },
+        { "who": "yuri", "face": "worry", "text": "내일 아침 10시가 시연인데?" },
+        { "who": "doyun", "face": "worry", "text": "보스전만 빼면 돌아가긴 해." }
+      ],
+      "choice": {
+        "question": "어떻게 할까?",
+        "options": [
+          { "text": "같이 고쳐 보자", "score": 2, "next": "night" },
+          { "text": "보스전은 빼자", "score": 1, "next": "cut" }
+        ]
+      }
+    },
+
+    "night": {
+      "place": "새벽 2시 · 동아리방",
+      "bg": "club",
+      "tint": [0.6, 0.6, 0.85, 1],
+      "cast": ["yuri", "doyun"],
+      "lines": [
+        { "who": "narr", "text": "원인은 아직 못 찾았다.", "look": { "yuri": "worry", "doyun": "worry" } },
+        { "who": "narr", "text": "도윤은 책상에 엎드려 잠들었다." },
+        { "who": "yuri", "face": "worry", "text": "(깨울까… 많이 피곤해 보이는데.)" }
+      ],
+      "choice": {
+        "question": "도윤을 깨울까?",
+        "options": [
+          { "text": "도윤을 깨운다", "score": 2, "next": "wake" },
+          { "text": "혼자 해 본다", "score": -1, "next": "alone" }
+        ]
+      }
+    },
+
+    "wake": {
+      "lines": [
+        { "who": "doyun", "face": "worry", "text": "어? 나 잠들었어? 미안!" },
+        { "who": "doyun", "face": "joy", "text": "잠깐, 여기 체력이 0으로 시작하잖아!" },
+        { "who": "yuri", "face": "joy", "text": "찾았다! 바로 고치자!" }
+      ],
+      "next": "@ending"
+    },
+
+    "alone": {
+      "place": "아침 6시 · 동아리방",
+      "bg": "club",
+      "tint": [1, 0.92, 0.88, 1],
+      "cast": ["yuri", "doyun"],
+      "lines": [
+        { "who": "narr", "text": "아침 6시, 유리는 혼자서 버그를 고쳤다.", "look": { "yuri": "smile" } },
+        { "who": "doyun", "face": "worry", "text": "왜 안 깨웠어? 같이 하고 싶었는데." },
+        { "who": "yuri", "face": "worry", "text": "…그냥, 자게 두고 싶었어." }
+      ],
+      "next": "@ending"
+    },
+
+    "cut": {
+      "lines": [
+        { "who": "narr", "text": "보스전을 지우자 도윤은 말이 없어졌다.", "look": { "doyun": "worry" } },
+        { "who": "doyun", "face": "worry", "text": "그 보스, 내가 한 달 동안 그린 건데." }
+      ],
+      "choice": {
+        "question": "뭐라고 말할까?",
+        "options": [
+          { "text": "솔직하게 말한다", "score": 1, "next": "honest" },
+          { "text": "괜찮다고 넘긴다", "score": -1, "next": "pass" }
+        ]
+      }
+    },
+
+    "honest": {
+      "lines": [
+        { "who": "yuri", "face": "worry", "text": "나도 아까워. 근데 멈추는 게 더 무서워." },
+        { "who": "yuri", "face": "smile", "text": "축제 끝나면 꼭 같이 고치자." },
+        { "who": "doyun", "face": "smile", "text": "…응. 약속이다." }
+      ],
+      "next": "@ending"
+    },
+
+    "pass": {
+      "lines": [
+        { "who": "yuri", "face": "smile", "text": "괜찮아, 아무도 모를 거야." },
+        { "who": "doyun", "face": "worry", "text": "…응, 그렇겠지." }
+      ],
+      "next": "@ending"
+    }
+  },
+
+  "endings": [
+    {
+      "min": 4,
+      "title": "둘이 만든 아침",
+      "summary": "함께 버그를 잡고 맞은\n최고의 축제",
+      "place": "축제 날 · 우리 부스",
+      "bg": "festival",
+      "tint": [1, 1, 1, 1],
+      "cast": ["yuri", "doyun"],
+      "lines": [
+        { "who": "narr", "text": "새벽 4시, 마침내 보스가 쓰러졌다.", "look": { "yuri": "joy", "doyun": "joy" } },
+        { "who": "narr", "text": "축제 날, 부스 앞에 줄이 길게 늘어섰다." },
+        { "who": "doyun", "face": "joy", "text": "내년에도 같이 만들자." },
+        { "who": "yuri", "face": "joy", "text": "당연하지. 다음 보스는 더 세게." }
+      ]
+    },
+    {
+      "min": 2,
+      "title": "다음 판에 계속",
+      "summary": "보스는 다음 버전에서\n만나기로 했다",
+      "place": "축제 날 · 우리 부스",
+      "bg": "festival",
+      "tint": [1, 1, 1, 1],
+      "cast": ["yuri", "doyun"],
+      "lines": [
+        { "who": "narr", "text": "시연은 무사히 끝났다. 마지막 손님이 물었다.", "look": { "yuri": "smile", "doyun": "smile" } },
+        { "who": "guest", "text": "보스는 없어요?" },
+        { "who": "doyun", "face": "joy", "text": "다음 버전에 나와요. 진짜 세요." },
+        { "who": "narr", "text": "유리는 도윤을 보고 웃었다.", "look": { "yuri": "joy" } }
+      ]
+    },
+    {
+      "min": -99,
+      "title": "말하지 못한 것",
+      "summary": "다음엔 꼭, 먼저\n말해 보기로 했다",
+      "place": "축제가 끝난 저녁 · 동아리방",
+      "bg": "club",
+      "tint": [0.8, 0.72, 0.85, 1],
+      "cast": ["yuri", "doyun"],
+      "lines": [
+        { "who": "narr", "text": "축제는 무사히 끝났다.", "look": { "yuri": "smile", "doyun": "smile" } },
+        { "who": "narr", "text": "정리하는 동아리방에서 둘 다 말이 없다.", "look": { "yuri": "worry", "doyun": "worry" } },
+        { "who": "doyun", "face": "smile", "text": "수고했어. 먼저 갈게." },
+        { "who": "narr", "text": "문이 닫혔다.", "exit": "doyun" },
+        { "who": "narr", "text": "유리는 하고 싶던 말을 끝내 하지 못했다.", "look": { "yuri": "worry" } }
+      ]
+    }
+  ]
+}

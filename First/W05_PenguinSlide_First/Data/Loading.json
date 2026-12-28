@@ -1,0 +1,16 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "BackgroundColor": "#cfe8ff",
+  "LoadingColor": "#cfe8ff",
+  "LoadingImage": "Resources/Images/bg.webp",
+  "LoadingMinTime": 0,
+  "LoadingBar": "",
+  "LoadingBarBack": "",
+  "LoadingBarColor": "#3aa0e8",
+  "LoadingBarX": 160,
+  "LoadingBarY": 1000,
+  "LoadingBarWidth": 400,
+  "LoadingBarHeight": 24,
+  "LoadingBarBehind": false
+}

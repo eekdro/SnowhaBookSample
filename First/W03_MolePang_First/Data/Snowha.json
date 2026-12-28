@@ -1,0 +1,2859 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "WhiteBoxStroke": 4,
+  "Paper": [
+    {
+      "Name": "Title",
+      "x": 0,
+      "y": 0,
+      "Visible": true,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "",
+      "UseScissor": false,
+      "ClipRect": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "BlockInput": false,
+      "Obj": [
+        {
+          "Name": "Bg",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 1280,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "TitleText",
+          "x": 40,
+          "y": 150,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 640,
+          "height": 140,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "SubText",
+          "x": 40,
+          "y": 300,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 640,
+          "height": 56,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "MoleL",
+          "x": 80,
+          "y": 660,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "HoleL",
+          "x": 60,
+          "y": 790,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "MoleR",
+          "x": 460,
+          "y": 680,
+          "Rotation": 0,
+          "Frame": 2,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "HoleR",
+          "x": 440,
+          "y": 790,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hammer",
+          "x": 285,
+          "y": 470,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 150,
+          "height": 166,
+          "Visible": true,
+          "ResIdx": 3,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BestBack",
+          "x": 160,
+          "y": 940,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 400,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            0,
+            0,
+            0,
+            0.25
+          ],
+          "Radius": 35
+        },
+        {
+          "Name": "BestStar",
+          "x": 180,
+          "y": 944,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 64,
+          "height": 62,
+          "Visible": true,
+          "ResIdx": 4,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BestText",
+          "x": 230,
+          "y": 945,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 320,
+          "height": 60,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BtnStart",
+          "x": 160,
+          "y": 1060,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 400,
+          "height": 116,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 7,
+          "ObjectType": 6,
+          "Color": [
+            0.35,
+            0.72,
+            0.24,
+            1
+          ],
+          "Radius": 58
+        },
+        {
+          "Name": "BtnStartText",
+          "x": 160,
+          "y": 1060,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 400,
+          "height": 116,
+          "Visible": true,
+          "ResIdx": 3,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    },
+    {
+      "Name": "Play",
+      "x": 0,
+      "y": 0,
+      "Visible": false,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "",
+      "UseScissor": false,
+      "ClipRect": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "BlockInput": false,
+      "Obj": [
+        {
+          "Name": "Bg",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 1280,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Field",
+          "x": 0,
+          "y": 160,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 1120,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 1,
+          "ObjectType": 4,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "HudBack",
+          "x": 20,
+          "y": 30,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 680,
+          "height": 110,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            1,
+            1,
+            1,
+            0.5
+          ],
+          "Radius": 40
+        },
+        {
+          "Name": "StarIcon",
+          "x": 44,
+          "y": 54,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 64,
+          "height": 62,
+          "Visible": true,
+          "ResIdx": 4,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ScoreText",
+          "x": 118,
+          "y": 50,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 280,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 4,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ClockIcon",
+          "x": 470,
+          "y": 51,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 64,
+          "height": 69,
+          "Visible": true,
+          "ResIdx": 5,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "TimeText",
+          "x": 544,
+          "y": 50,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 140,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 5,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ComboText",
+          "x": 110,
+          "y": 175,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 500,
+          "height": 80,
+          "Visible": false,
+          "ResIdx": 6,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole0",
+          "x": 15,
+          "y": 530,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole1",
+          "x": 250,
+          "y": 530,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole2",
+          "x": 485,
+          "y": 530,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole3",
+          "x": 15,
+          "y": 785,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole4",
+          "x": 250,
+          "y": 785,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole5",
+          "x": 485,
+          "y": 785,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole6",
+          "x": 15,
+          "y": 1040,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole7",
+          "x": 250,
+          "y": 1040,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Hole8",
+          "x": 485,
+          "y": 1040,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 118,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    },
+    {
+      "Name": "PlayRow0",
+      "x": 0,
+      "y": 0,
+      "Visible": false,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "Play",
+      "UseScissor": true,
+      "ClipRect": [
+        0,
+        380,
+        720,
+        218
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "BlockInput": false,
+      "Obj": [
+        {
+          "Name": "Mole0",
+          "x": 35,
+          "y": 598,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Mole1",
+          "x": 270,
+          "y": 598,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Mole2",
+          "x": 505,
+          "y": 598,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    },
+    {
+      "Name": "PlayRow1",
+      "x": 0,
+      "y": 0,
+      "Visible": false,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "Play",
+      "UseScissor": true,
+      "ClipRect": [
+        0,
+        635,
+        720,
+        218
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "BlockInput": false,
+      "Obj": [
+        {
+          "Name": "Mole0",
+          "x": 35,
+          "y": 853,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Mole1",
+          "x": 270,
+          "y": 853,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Mole2",
+          "x": 505,
+          "y": 853,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    },
+    {
+      "Name": "PlayRow2",
+      "x": 0,
+      "y": 0,
+      "Visible": false,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "Play",
+      "UseScissor": true,
+      "ClipRect": [
+        0,
+        890,
+        720,
+        218
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "BlockInput": false,
+      "Obj": [
+        {
+          "Name": "Mole0",
+          "x": 35,
+          "y": 1108,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Mole1",
+          "x": 270,
+          "y": 1108,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Mole2",
+          "x": 505,
+          "y": 1108,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 180,
+          "height": 180,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 1,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    },
+    {
+      "Name": "PlayFx",
+      "x": 0,
+      "y": 0,
+      "Visible": false,
+      "UseKey": false,
+      "UseMouse": false,
+      "Direction": 0,
+      "Movement": 0,
+      "Parent": "Play",
+      "UseScissor": false,
+      "ClipRect": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "BlockInput": false,
+      "Obj": [
+        {
+          "Name": "Hammer",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 150,
+          "height": 166,
+          "Visible": false,
+          "ResIdx": 3,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Float0",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 60,
+          "Visible": false,
+          "ResIdx": 7,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Float1",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 60,
+          "Visible": false,
+          "ResIdx": 8,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Float2",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 60,
+          "Visible": false,
+          "ResIdx": 9,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Float3",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 60,
+          "Visible": false,
+          "ResIdx": 10,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Float4",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 60,
+          "Visible": false,
+          "ResIdx": 11,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Float5",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 200,
+          "height": 60,
+          "Visible": false,
+          "ResIdx": 12,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    },
+    {
+      "Name": "Result",
+      "x": 0,
+      "y": 0,
+      "Visible": false,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 5,
+      "Movement": 27,
+      "Parent": "",
+      "UseScissor": false,
+      "ClipRect": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "ScrollType": 0,
+      "ScrollBar": false,
+      "BackColor": [
+        0,
+        0,
+        0,
+        0.6
+      ],
+      "BlockInput": true,
+      "Obj": [
+        {
+          "Name": "Panel",
+          "x": 70,
+          "y": 230,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 580,
+          "height": 880,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            1,
+            0.97,
+            0.88,
+            1
+          ],
+          "Radius": 44
+        },
+        {
+          "Name": "PanelLine",
+          "x": 90,
+          "y": 250,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 540,
+          "height": 840,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            1,
+            0.85,
+            0.5,
+            0.35
+          ],
+          "Radius": 34
+        },
+        {
+          "Name": "Star0",
+          "x": 236,
+          "y": 270,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 64,
+          "height": 62,
+          "Visible": true,
+          "ResIdx": 4,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Star1",
+          "x": 328,
+          "y": 250,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 64,
+          "height": 62,
+          "Visible": true,
+          "ResIdx": 4,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Star2",
+          "x": 420,
+          "y": 270,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 64,
+          "height": 62,
+          "Visible": true,
+          "ResIdx": 4,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "TitleText",
+          "x": 70,
+          "y": 340,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 580,
+          "height": 110,
+          "Visible": true,
+          "ResIdx": 13,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Row0",
+          "x": 120,
+          "y": 480,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 480,
+          "height": 84,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            1,
+            0.88,
+            0.65,
+            0.6
+          ],
+          "Radius": 24
+        },
+        {
+          "Name": "LabelScore",
+          "x": 145,
+          "y": 487,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 14,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ScoreValue",
+          "x": 330,
+          "y": 487,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 245,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 15,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Row1",
+          "x": 120,
+          "y": 580,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 480,
+          "height": 84,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            1,
+            0.88,
+            0.65,
+            0.6
+          ],
+          "Radius": 24
+        },
+        {
+          "Name": "LabelCombo",
+          "x": 145,
+          "y": 587,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 16,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ComboValue",
+          "x": 330,
+          "y": 587,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 245,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 17,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Row2",
+          "x": 120,
+          "y": 680,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 480,
+          "height": 84,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            1,
+            0.88,
+            0.65,
+            0.6
+          ],
+          "Radius": 24
+        },
+        {
+          "Name": "LabelBest",
+          "x": 145,
+          "y": 687,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 220,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 18,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BestValue",
+          "x": 330,
+          "y": 687,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 245,
+          "height": 70,
+          "Visible": true,
+          "ResIdx": 19,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "NewRecord",
+          "x": 70,
+          "y": 780,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 580,
+          "height": 70,
+          "Visible": false,
+          "ResIdx": 20,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BtnRetry",
+          "x": 140,
+          "y": 860,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 440,
+          "height": 104,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 7,
+          "ObjectType": 6,
+          "Color": [
+            0.35,
+            0.72,
+            0.24,
+            1
+          ],
+          "Radius": 52
+        },
+        {
+          "Name": "BtnRetryText",
+          "x": 140,
+          "y": 860,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 440,
+          "height": 104,
+          "Visible": true,
+          "ResIdx": 21,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BtnHome",
+          "x": 140,
+          "y": 980,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 440,
+          "height": 104,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 7,
+          "ObjectType": 6,
+          "Color": [
+            0.27,
+            0.58,
+            0.9,
+            1
+          ],
+          "Radius": 52
+        },
+        {
+          "Name": "BtnHomeText",
+          "x": 140,
+          "y": 980,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 440,
+          "height": 104,
+          "Visible": true,
+          "ResIdx": 22,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    }
+  ],
+  "Group": [],
+  "ResImage": [
+    {
+      "GroupName": "Game",
+      "Path": "Resources/Images/",
+      "Filename": "bg.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "GroupName": "Game",
+      "Path": "Resources/Images/",
+      "Filename": "mole.webp",
+      "FrameX": 2,
+      "FrameY": 2,
+      "width": 360,
+      "height": 360
+    },
+    {
+      "GroupName": "Game",
+      "Path": "Resources/Images/",
+      "Filename": "hole.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 220,
+      "height": 118
+    },
+    {
+      "GroupName": "Game",
+      "Path": "Resources/Images/",
+      "Filename": "hammer.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 150,
+      "height": 166
+    },
+    {
+      "GroupName": "UI",
+      "Path": "Resources/Images/",
+      "Filename": "star.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 64,
+      "height": 62
+    },
+    {
+      "GroupName": "UI",
+      "Path": "Resources/Images/",
+      "Filename": "clock.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 64,
+      "height": 69
+    }
+  ],
+  "ResVideo": [],
+  "ResPack": [],
+  "ResText": [
+    {
+      "Text": "두더지 팡!",
+      "StyleIndex": 0,
+      "LineHeight": 140,
+      "MaxLine": 1
+    },
+    {
+      "Text": "30초 동안 두더지를 잡아라!",
+      "StyleIndex": 1,
+      "LineHeight": 56,
+      "MaxLine": 1
+    },
+    {
+      "Text": "최고 기록 0",
+      "StyleIndex": 1,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "시작하기",
+      "StyleIndex": 3,
+      "LineHeight": 116,
+      "MaxLine": 1
+    },
+    {
+      "Text": "0",
+      "StyleIndex": 2,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "30",
+      "StyleIndex": 2,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "",
+      "StyleIndex": 4,
+      "LineHeight": 80,
+      "MaxLine": 1
+    },
+    {
+      "Text": "+10",
+      "StyleIndex": 5,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "+10",
+      "StyleIndex": 5,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "+10",
+      "StyleIndex": 5,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "+10",
+      "StyleIndex": 5,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "+10",
+      "StyleIndex": 5,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "+10",
+      "StyleIndex": 5,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "시간 종료!",
+      "StyleIndex": 6,
+      "LineHeight": 110,
+      "MaxLine": 1
+    },
+    {
+      "Text": "점수",
+      "StyleIndex": 7,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "0",
+      "StyleIndex": 8,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "최고 콤보",
+      "StyleIndex": 7,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "0",
+      "StyleIndex": 8,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "최고 기록",
+      "StyleIndex": 7,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "0",
+      "StyleIndex": 8,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "신기록!",
+      "StyleIndex": 9,
+      "LineHeight": 70,
+      "MaxLine": 1
+    },
+    {
+      "Text": "다시 하기",
+      "StyleIndex": 3,
+      "LineHeight": 104,
+      "MaxLine": 1
+    },
+    {
+      "Text": "처음으로",
+      "StyleIndex": 3,
+      "LineHeight": 104,
+      "MaxLine": 1
+    }
+  ],
+  "ResTextStyle": [
+    {
+      "Name": "Title",
+      "Font": "104px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#FFE14D",
+      "StrokeStyle": "#6B3A1A",
+      "StrokeWidth": 9,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 4,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 5,
+      "GradientType": 2,
+      "GradientColors": [
+        "#FFF27A",
+        "#FFB300"
+      ],
+      "GradientColorsPos": [
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Sub",
+      "Font": "38px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#FFFFFF",
+      "StrokeStyle": "#6B3A1A",
+      "StrokeWidth": 5,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Hud",
+      "Font": "52px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "left",
+      "FillStyle": "#FFFFFF",
+      "StrokeStyle": "#5A3214",
+      "StrokeWidth": 6,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Button",
+      "Font": "48px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#FFFFFF",
+      "StrokeStyle": "#2D5A1B",
+      "StrokeWidth": 4,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Combo",
+      "Font": "58px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#FFF6C8",
+      "StrokeStyle": "#E0561B",
+      "StrokeWidth": 7,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 4,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 5,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Popup",
+      "Font": "46px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#FFE14D",
+      "StrokeStyle": "#6B3A1A",
+      "StrokeWidth": 6,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "ResultTitle",
+      "Font": "84px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#FFB300",
+      "StrokeStyle": "#6B3A1A",
+      "StrokeWidth": 7,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 4,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 5,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Label",
+      "Font": "40px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "left",
+      "FillStyle": "#7A4A24",
+      "StrokeStyle": "#000000",
+      "StrokeWidth": 0,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Value",
+      "Font": "48px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "right",
+      "FillStyle": "#E0561B",
+      "StrokeStyle": "#FFFFFF",
+      "StrokeWidth": 4,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "NewRecord",
+      "Font": "46px \"Jua\", sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#FF3B6B",
+      "StrokeStyle": "#FFFFFF",
+      "StrokeWidth": 6,
+      "ShadowColor": "rgba(0,0,0,0.35)",
+      "ShadowBlur": 4,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 5,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    }
+  ],
+  "ResInputStyle": [],
+  "ResInput": [],
+  "ResSound": [
+    {
+      "Name": "BGM",
+      "Path": "Resources/Sound/",
+      "Filename": "bgm.m4a"
+    },
+    {
+      "Name": "Click",
+      "Path": "Resources/Sound/",
+      "Filename": "click.m4a"
+    },
+    {
+      "Name": "Miss",
+      "Path": "Resources/Sound/",
+      "Filename": "miss.m4a"
+    },
+    {
+      "Name": "Pop",
+      "Path": "Resources/Sound/",
+      "Filename": "pop.m4a"
+    },
+    {
+      "Name": "Star",
+      "Path": "Resources/Sound/",
+      "Filename": "star.m4a"
+    },
+    {
+      "Name": "Tick",
+      "Path": "Resources/Sound/",
+      "Filename": "tick.m4a"
+    },
+    {
+      "Name": "Win",
+      "Path": "Resources/Sound/",
+      "Filename": "win.m4a"
+    }
+  ],
+  "ResFont": [
+    {
+      "Family": "Jua",
+      "Source": "google",
+      "Url": "https://fonts.googleapis.com/css2?family=Jua&display=swap",
+      "Path": "",
+      "Filename": ""
+    }
+  ],
+  "ResParticle": [
+    {
+      "Name": "StarBurst",
+      "Particles": [
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 150,
+          "Height": 150,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 1,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.28,
+          "CreateCount": 1,
+          "ParticleRotationType": 0,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 0,
+          "StartScale": [
+            0.3,
+            0.3
+          ],
+          "EndScale": [
+            1.2,
+            1.2
+          ],
+          "MotionScale": 5,
+          "StartColor": [
+            1,
+            1,
+            0.8,
+            0.9
+          ],
+          "EndColor": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "Speed": 1,
+          "Force": 0,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 30,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 9999,
+          "LifeTimeRandom": 0,
+          "ScaleRandom": 0,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            0,
+            4
+          ],
+          "Width": 52,
+          "Height": 50,
+          "Gravity": [
+            0,
+            3
+          ],
+          "CreateInstanceCount": 9,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.65,
+          "CreateCount": 1,
+          "ParticleRotationType": 2,
+          "ParticleCreateType": 0,
+          "RotationDirection": 0,
+          "RotationSpeed": 4,
+          "StartScale": [
+            1,
+            1
+          ],
+          "EndScale": [
+            0.35,
+            0.35
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "EndColor": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "Speed": 1,
+          "Force": 150,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 40,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 0,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 12,
+          "Height": 12,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 12,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.45,
+          "CreateCount": 1,
+          "ParticleRotationType": 0,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 0,
+          "StartScale": [
+            1.2,
+            1.2
+          ],
+          "EndScale": [
+            0.3,
+            0.3
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            1,
+            0.95,
+            0.5,
+            1
+          ],
+          "EndColor": [
+            1,
+            0.6,
+            0.2,
+            0
+          ],
+          "Speed": 1,
+          "Force": 110,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 30,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 9999,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        }
+      ]
+    },
+    {
+      "Name": "GoldBurst",
+      "Particles": [
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 230,
+          "Height": 230,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 1,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.35,
+          "CreateCount": 1,
+          "ParticleRotationType": 0,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 0,
+          "StartScale": [
+            0.3,
+            0.3
+          ],
+          "EndScale": [
+            1.3,
+            1.3
+          ],
+          "MotionScale": 5,
+          "StartColor": [
+            1,
+            0.85,
+            0.2,
+            0.9
+          ],
+          "EndColor": [
+            1,
+            1,
+            0.6,
+            0
+          ],
+          "Speed": 1,
+          "Force": 0,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 30,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 9999,
+          "LifeTimeRandom": 0,
+          "ScaleRandom": 0,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            0,
+            4
+          ],
+          "Width": 64,
+          "Height": 62,
+          "Gravity": [
+            0,
+            4
+          ],
+          "CreateInstanceCount": 16,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.85,
+          "CreateCount": 1,
+          "ParticleRotationType": 2,
+          "ParticleCreateType": 0,
+          "RotationDirection": 0,
+          "RotationSpeed": 5,
+          "StartScale": [
+            1.1,
+            1.1
+          ],
+          "EndScale": [
+            0.3,
+            0.3
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "EndColor": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "Speed": 1,
+          "Force": 230,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 22.5,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 0,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 14,
+          "Height": 14,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 24,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.7,
+          "CreateCount": 1,
+          "ParticleRotationType": 0,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 0,
+          "StartScale": [
+            1.3,
+            1.3
+          ],
+          "EndScale": [
+            0.2,
+            0.2
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            1,
+            1,
+            0.6,
+            1
+          ],
+          "EndColor": [
+            1,
+            0.7,
+            0,
+            0
+          ],
+          "Speed": 1,
+          "Force": 180,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 30,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 9999,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 90,
+          "Height": 10,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 12,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.35,
+          "CreateCount": 1,
+          "ParticleRotationType": 1,
+          "ParticleCreateType": 0,
+          "RotationDirection": 0,
+          "RotationSpeed": 0,
+          "StartScale": [
+            0.3,
+            1
+          ],
+          "EndScale": [
+            1,
+            0.3
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            1,
+            1,
+            0.8,
+            1
+          ],
+          "EndColor": [
+            1,
+            0.8,
+            0.2,
+            0
+          ],
+          "Speed": 1,
+          "Force": 160,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 30,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 5,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        }
+      ]
+    },
+    {
+      "Name": "Escape",
+      "Particles": [
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 30,
+          "Height": 30,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 7,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.5,
+          "CreateCount": 1,
+          "ParticleRotationType": 0,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 0,
+          "StartScale": [
+            0.6,
+            0.6
+          ],
+          "EndScale": [
+            1.4,
+            1.4
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            0.65,
+            0.48,
+            0.32,
+            0.8
+          ],
+          "EndColor": [
+            0.75,
+            0.6,
+            0.45,
+            0
+          ],
+          "Speed": 1,
+          "Force": 50,
+          "SpreadStartAngle": 190,
+          "SpreadEndAngle": 350,
+          "AngleInterval": 30,
+          "PositionScope": [
+            90,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 9999,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        }
+      ]
+    },
+    {
+      "Name": "TapRing",
+      "Particles": [
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 70,
+          "Height": 70,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 1,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.25,
+          "CreateCount": 1,
+          "ParticleRotationType": 0,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 0,
+          "StartScale": [
+            0.4,
+            0.4
+          ],
+          "EndScale": [
+            1.2,
+            1.2
+          ],
+          "MotionScale": 5,
+          "StartColor": [
+            1,
+            1,
+            1,
+            0.6
+          ],
+          "EndColor": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "Speed": 1,
+          "Force": 0,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 30,
+          "PositionScope": [
+            10,
+            10
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 9999,
+          "LifeTimeRandom": 0,
+          "ScaleRandom": 0,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 1,
+          "FadeIn": 0,
+          "ScopeType": 1
+        }
+      ]
+    },
+    {
+      "Name": "Confetti",
+      "Particles": [
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 16,
+          "Height": 26,
+          "Gravity": [
+            0,
+            14
+          ],
+          "CreateInstanceCount": 10,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0.15,
+          "InstanceLifeTime": 1.6,
+          "CreateCount": 3,
+          "ParticleRotationType": 2,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 6,
+          "StartScale": [
+            1,
+            1
+          ],
+          "EndScale": [
+            1,
+            1
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            1,
+            0.35,
+            0.4,
+            1
+          ],
+          "EndColor": [
+            1,
+            0.35,
+            0.4,
+            0
+          ],
+          "Speed": 1,
+          "Force": 520,
+          "SpreadStartAngle": 220,
+          "SpreadEndAngle": 320,
+          "AngleInterval": 30,
+          "PositionScope": [
+            200,
+            20
+          ],
+          "MoveType": 2,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 3,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 16,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 16,
+          "Height": 26,
+          "Gravity": [
+            0,
+            14
+          ],
+          "CreateInstanceCount": 10,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0.15,
+          "InstanceLifeTime": 1.6,
+          "CreateCount": 3,
+          "ParticleRotationType": 2,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 6,
+          "StartScale": [
+            1,
+            1
+          ],
+          "EndScale": [
+            1,
+            1
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            0.3,
+            0.75,
+            1,
+            1
+          ],
+          "EndColor": [
+            0.3,
+            0.75,
+            1,
+            0
+          ],
+          "Speed": 1,
+          "Force": 520,
+          "SpreadStartAngle": 220,
+          "SpreadEndAngle": 320,
+          "AngleInterval": 30,
+          "PositionScope": [
+            200,
+            20
+          ],
+          "MoveType": 2,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 3,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 16,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 16,
+          "Height": 26,
+          "Gravity": [
+            0,
+            14
+          ],
+          "CreateInstanceCount": 10,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0.15,
+          "InstanceLifeTime": 1.6,
+          "CreateCount": 3,
+          "ParticleRotationType": 2,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 6,
+          "StartScale": [
+            1,
+            1
+          ],
+          "EndScale": [
+            1,
+            1
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            1,
+            0.85,
+            0.2,
+            1
+          ],
+          "EndColor": [
+            1,
+            0.85,
+            0.2,
+            0
+          ],
+          "Speed": 1,
+          "Force": 520,
+          "SpreadStartAngle": 220,
+          "SpreadEndAngle": 320,
+          "AngleInterval": 30,
+          "PositionScope": [
+            200,
+            20
+          ],
+          "MoveType": 2,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 3,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 16,
+          "FadeIn": 0,
+          "ScopeType": 1
+        },
+        {
+          "ResImage": [
+            6,
+            -1
+          ],
+          "Width": 16,
+          "Height": 26,
+          "Gravity": [
+            0,
+            14
+          ],
+          "CreateInstanceCount": 10,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0.15,
+          "InstanceLifeTime": 1.6,
+          "CreateCount": 3,
+          "ParticleRotationType": 2,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 6,
+          "StartScale": [
+            1,
+            1
+          ],
+          "EndScale": [
+            1,
+            1
+          ],
+          "MotionScale": 0,
+          "StartColor": [
+            0.45,
+            0.85,
+            0.35,
+            1
+          ],
+          "EndColor": [
+            0.45,
+            0.85,
+            0.35,
+            0
+          ],
+          "Speed": 1,
+          "Force": 520,
+          "SpreadStartAngle": 220,
+          "SpreadEndAngle": 320,
+          "AngleInterval": 30,
+          "PositionScope": [
+            200,
+            20
+          ],
+          "MoveType": 2,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 3,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 16,
+          "FadeIn": 0,
+          "ScopeType": 1
+        }
+      ]
+    },
+    {
+      "Name": "Sparkle",
+      "Particles": [
+        {
+          "ResImage": [
+            0,
+            4
+          ],
+          "Width": 30,
+          "Height": 29,
+          "Gravity": [
+            0,
+            0
+          ],
+          "CreateInstanceCount": 2,
+          "IncreaseCount": 0,
+          "CreateInstanceInterval": 0,
+          "InstanceLifeTime": 0.9,
+          "CreateCount": 1,
+          "ParticleRotationType": 2,
+          "ParticleCreateType": 1,
+          "RotationDirection": 0,
+          "RotationSpeed": 2,
+          "StartScale": [
+            0.2,
+            0.2
+          ],
+          "EndScale": [
+            1,
+            1
+          ],
+          "MotionScale": 27,
+          "StartColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "EndColor": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "Speed": 1,
+          "Force": 10,
+          "SpreadStartAngle": 0,
+          "SpreadEndAngle": 360,
+          "AngleInterval": 30,
+          "PositionScope": [
+            560,
+            120
+          ],
+          "MoveType": 5,
+          "MaxFrame": 0,
+          "FrameSpeed": 0,
+          "Radius": 0,
+          "LifeTimeRandom": 0.2,
+          "ScaleRandom": 0.2,
+          "ForceRandom": 0.3,
+          "RotationSpeedRandom": 0.3,
+          "ColorMoveType": 0,
+          "AlphaMoveType": 16,
+          "FadeIn": 0.3,
+          "ScopeType": 1
+        }
+      ]
+    }
+  ]
+}

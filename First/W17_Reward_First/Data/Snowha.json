@@ -1,0 +1,359 @@
+{
+  "ScreenWidth": 720,
+  "ScreenHeight": 1280,
+  "WhiteBoxStroke": 4,
+  "Paper": [
+    {
+      "Name": "MainUI",
+      "x": 0,
+      "y": 0,
+      "Visible": true,
+      "UseKey": false,
+      "UseMouse": true,
+      "Direction": 0,
+      "Movement": 0,
+      "Obj": [
+        {
+          "Name": "Bg",
+          "x": 0,
+          "y": 0,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 1280,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "TitleText",
+          "x": 0,
+          "y": 60,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 720,
+          "height": 90,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Raccoon",
+          "x": 200,
+          "y": 150,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 320,
+          "height": 320,
+          "Visible": true,
+          "ResIdx": 6,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "Card",
+          "x": 160,
+          "y": 500,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 400,
+          "height": 460,
+          "Visible": true,
+          "ResIdx": 0,
+          "Click": 0,
+          "ObjectType": 6,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 32
+        },
+        {
+          "Name": "Item",
+          "x": 240,
+          "y": 530,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 240,
+          "height": 240,
+          "Visible": true,
+          "ResIdx": 3,
+          "Click": 0,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ItemName",
+          "x": 160,
+          "y": 790,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 400,
+          "height": 60,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "ItemCount",
+          "x": 160,
+          "y": 860,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 400,
+          "height": 60,
+          "Visible": true,
+          "ResIdx": 2,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BtnGet",
+          "x": 225,
+          "y": 1030,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 270,
+          "height": 110,
+          "Visible": true,
+          "ResIdx": 1,
+          "Click": 7,
+          "ObjectType": 0,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        },
+        {
+          "Name": "BtnGetText",
+          "x": 225,
+          "y": 1030,
+          "Rotation": 0,
+          "Frame": 0,
+          "width": 270,
+          "height": 110,
+          "Visible": true,
+          "ResIdx": 3,
+          "Click": 0,
+          "ObjectType": 1,
+          "Color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Radius": 0
+        }
+      ]
+    }
+  ],
+  "ResImage": [
+    {
+      "GroupName": "",
+      "Path": "Resources/",
+      "Filename": "bg.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "GroupName": "",
+      "Path": "Resources/",
+      "Filename": "btn_frame.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 270,
+      "height": 110
+    },
+    {
+      "GroupName": "",
+      "Path": "Resources/",
+      "Filename": "item_coin.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "GroupName": "",
+      "Path": "Resources/",
+      "Filename": "item_fish.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "GroupName": "",
+      "Path": "Resources/",
+      "Filename": "item_reel.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "GroupName": "",
+      "Path": "Resources/",
+      "Filename": "panel_frame.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 240,
+      "height": 240
+    },
+    {
+      "GroupName": "",
+      "Path": "Resources/",
+      "Filename": "raccoon.webp",
+      "FrameX": 1,
+      "FrameY": 1,
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "ResVideo": [],
+  "ResSound": [],
+  "ResPack": [],
+  "ResText": [
+    {
+      "Text": "보상 획득!",
+      "StyleIndex": 0,
+      "LineHeight": 90,
+      "MaxLine": 1
+    },
+    {
+      "Text": "보름달 잉어",
+      "StyleIndex": 1,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "x 3",
+      "StyleIndex": 2,
+      "LineHeight": 60,
+      "MaxLine": 1
+    },
+    {
+      "Text": "받기",
+      "StyleIndex": 3,
+      "LineHeight": 110,
+      "MaxLine": 1
+    }
+  ],
+  "ResTextStyle": [
+    {
+      "Name": "Title",
+      "Font": "56px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#ffffff",
+      "StrokeStyle": "#000000",
+      "StrokeWidth": 0,
+      "ShadowColor": "rgba(0,0,0,0)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "ItemName",
+      "Font": "40px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#333333",
+      "StrokeStyle": "#000000",
+      "StrokeWidth": 0,
+      "ShadowColor": "rgba(0,0,0,0)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "ItemCount",
+      "Font": "36px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#666666",
+      "StrokeStyle": "#000000",
+      "StrokeWidth": 0,
+      "ShadowColor": "rgba(0,0,0,0)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    },
+    {
+      "Name": "Btn",
+      "Font": "44px sans-serif",
+      "TextBaseline": "middle",
+      "TextAlign": "center",
+      "FillStyle": "#ffffff",
+      "StrokeStyle": "#000000",
+      "StrokeWidth": 0,
+      "ShadowColor": "rgba(0,0,0,0)",
+      "ShadowBlur": 0,
+      "ShadowOffsetX": 0,
+      "ShadowOffsetY": 0,
+      "GradientType": 0,
+      "GradientColors": [],
+      "GradientColorsPos": []
+    }
+  ]
+}

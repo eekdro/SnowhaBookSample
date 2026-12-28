@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "snowha-api": { "type": "http", "url": "https://gmapi.snowha.com/mcp" },
+    "snowha-settings": { "type": "http", "url": "https://gmapi.snowha.com/admin/mcp" }
+  }
+}
