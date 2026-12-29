@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -21,9 +22,9 @@
       "BlockInput": false,
       "Obj": [
         { "Name": "Bg", "x": 0, "y": 0, "Rotation": 0, "Frame": 0, "width": 720, "height": 1280, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 6, "Color": [0.53, 0.81, 0.98, 1], "Radius": 0 },
-        { "Name": "TxtTitle", "x": 40, "y": 260, "Rotation": 0, "Frame": 0, "width": 640, "height": 130, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
+        { "Name": "TxtTitle", "x": 51, "y": 262, "Rotation": 0, "Frame": 0, "width": 640, "height": 130, "Visible": true, "ResIdx": 0, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 },
         { "Name": "BtnTap", "x": 185, "y": 580, "Rotation": 0, "Frame": 0, "width": 350, "height": 120, "Visible": true, "ResIdx": 0, "Click": 7, "ObjectType": 6, "Color": [1, 0.55, 0.25, 1], "Radius": 60 },
-        { "Name": "TxtTap", "x": 185, "y": 600, "Rotation": 0, "Frame": 0, "width": 350, "height": 80, "Visible": true, "ResIdx": 1, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 }
+        { "Name": "TxtTap", "x": 189, "y": 602, "Rotation": 0, "Frame": 0, "width": 350, "height": 80, "Visible": true, "ResIdx": 1, "Click": 0, "ObjectType": 1, "Color": [1, 1, 1, 1], "Radius": 0 }
       ]
     }
   ],

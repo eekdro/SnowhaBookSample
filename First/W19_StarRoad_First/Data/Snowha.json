@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -81,8 +82,8 @@
       "Obj": [
         {
           "Name": "Logo",
-          "x": 0,
-          "y": 230,
+          "x": 13,
+          "y": 233,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -101,8 +102,8 @@
         },
         {
           "Name": "Sub",
-          "x": 0,
-          "y": 380,
+          "x": 4,
+          "y": 383,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -141,8 +142,8 @@
         },
         {
           "Name": "BtnStartText",
-          "x": 200,
-          "y": 1020,
+          "x": 205,
+          "y": 1022,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,
@@ -161,8 +162,8 @@
         },
         {
           "Name": "Help",
-          "x": 60,
-          "y": 1150,
+          "x": 63,
+          "y": 1152,
           "Rotation": 0,
           "Frame": 0,
           "width": 600,
@@ -230,8 +231,8 @@
         },
         {
           "Name": "DistText",
-          "x": 24,
-          "y": 34,
+          "x": 29,
+          "y": 38,
           "Rotation": 0,
           "Frame": 0,
           "width": 300,
@@ -270,8 +271,8 @@
         },
         {
           "Name": "StarIcon",
-          "x": 470,
-          "y": 34,
+          "x": 475,
+          "y": 37,
           "Rotation": 0,
           "Frame": 0,
           "width": 84,
@@ -290,8 +291,8 @@
         },
         {
           "Name": "StarText",
-          "x": 540,
-          "y": 34,
+          "x": 545,
+          "y": 38,
           "Rotation": 0,
           "Frame": 0,
           "width": 140,
@@ -310,8 +311,8 @@
         },
         {
           "Name": "Hint",
-          "x": 0,
-          "y": 820,
+          "x": 5,
+          "y": 824,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -399,8 +400,8 @@
         },
         {
           "Name": "ResTitle",
-          "x": 90,
-          "y": 330,
+          "x": 100,
+          "y": 334,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -420,7 +421,7 @@
         {
           "Name": "DistLabel",
           "x": 90,
-          "y": 470,
+          "y": 469,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -439,8 +440,8 @@
         },
         {
           "Name": "DistValue",
-          "x": 90,
-          "y": 520,
+          "x": 96,
+          "y": 523,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -460,7 +461,7 @@
         {
           "Name": "StarLabel",
           "x": 90,
-          "y": 630,
+          "y": 629,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -479,8 +480,8 @@
         },
         {
           "Name": "StarValue",
-          "x": 90,
-          "y": 680,
+          "x": 96,
+          "y": 683,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -519,8 +520,8 @@
         },
         {
           "Name": "BtnRetryText",
-          "x": 200,
-          "y": 812,
+          "x": 205,
+          "y": 814,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,

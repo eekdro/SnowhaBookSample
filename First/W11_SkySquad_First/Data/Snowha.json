@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -52,8 +53,8 @@
         },
         {
           "Name": "Logo",
-          "x": 40,
-          "y": 250,
+          "x": 50,
+          "y": 262,
           "Rotation": 0,
           "Frame": 0,
           "width": 640,
@@ -72,8 +73,8 @@
         },
         {
           "Name": "Sub",
-          "x": 160,
-          "y": 384,
+          "x": 167,
+          "y": 393,
           "Rotation": 0,
           "Frame": 0,
           "width": 400,
@@ -132,8 +133,8 @@
         },
         {
           "Name": "BtnStartText",
-          "x": 200,
-          "y": 928,
+          "x": 206,
+          "y": 936,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,
@@ -152,8 +153,8 @@
         },
         {
           "Name": "Hint",
-          "x": 60,
-          "y": 1080,
+          "x": 66,
+          "y": 1088,
           "Rotation": 0,
           "Frame": 0,
           "width": 600,
@@ -291,7 +292,7 @@
         {
           "Name": "Score",
           "x": 28,
-          "y": 28,
+          "y": 37,
           "Rotation": 0,
           "Frame": 0,
           "width": 400,
@@ -439,8 +440,8 @@
         },
         {
           "Name": "ResultTitle",
-          "x": 100,
-          "y": 392,
+          "x": 108,
+          "y": 402,
           "Rotation": 0,
           "Frame": 0,
           "width": 520,
@@ -460,7 +461,7 @@
         {
           "Name": "ScoreLabel",
           "x": 100,
-          "y": 540,
+          "y": 542,
           "Rotation": 0,
           "Frame": 0,
           "width": 520,
@@ -479,8 +480,8 @@
         },
         {
           "Name": "ResultScore",
-          "x": 100,
-          "y": 596,
+          "x": 109,
+          "y": 607,
           "Rotation": 0,
           "Frame": 0,
           "width": 520,
@@ -519,8 +520,8 @@
         },
         {
           "Name": "BtnRetryText",
-          "x": 170,
-          "y": 782,
+          "x": 176,
+          "y": 790,
           "Rotation": 0,
           "Frame": 0,
           "width": 380,
@@ -559,8 +560,8 @@
         },
         {
           "Name": "BtnHomeText",
-          "x": 250,
-          "y": 966,
+          "x": 256,
+          "y": 974,
           "Rotation": 0,
           "Frame": 0,
           "width": 220,

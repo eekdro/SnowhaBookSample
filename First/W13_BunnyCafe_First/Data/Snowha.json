@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -52,8 +53,8 @@
         },
         {
           "Name": "Logo",
-          "x": 0,
-          "y": 110,
+          "x": 9,
+          "y": 116,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -72,8 +73,8 @@
         },
         {
           "Name": "Sub",
-          "x": 0,
-          "y": 210,
+          "x": 6,
+          "y": 216,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -132,8 +133,8 @@
         },
         {
           "Name": "BtnText",
-          "x": 210,
-          "y": 1110,
+          "x": 215,
+          "y": 1115,
           "Rotation": 0,
           "Frame": 0,
           "width": 300,
@@ -262,7 +263,7 @@
         {
           "Name": "CoinText",
           "x": 104,
-          "y": 28,
+          "y": 32,
           "Rotation": 0,
           "Frame": 0,
           "width": 124,
@@ -322,7 +323,7 @@
         {
           "Name": "ServedText",
           "x": 514,
-          "y": 28,
+          "y": 32,
           "Rotation": 0,
           "Frame": 0,
           "width": 64,
@@ -362,7 +363,7 @@
         {
           "Name": "LostText",
           "x": 636,
-          "y": 28,
+          "y": 32,
           "Rotation": 0,
           "Frame": 0,
           "width": 60,
@@ -461,8 +462,8 @@
         },
         {
           "Name": "TrayText0",
-          "x": 130,
-          "y": 976,
+          "x": 135,
+          "y": 981,
           "Rotation": 0,
           "Frame": 0,
           "width": 200,
@@ -561,8 +562,8 @@
         },
         {
           "Name": "TrayText1",
-          "x": 390,
-          "y": 976,
+          "x": 395,
+          "y": 981,
           "Rotation": 0,
           "Frame": 0,
           "width": 200,
@@ -581,8 +582,8 @@
         },
         {
           "Name": "Tip",
-          "x": 0,
-          "y": 724,
+          "x": 6,
+          "y": 730,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -711,7 +712,7 @@
         {
           "Name": "CardPrice0",
           "x": 92,
-          "y": 1194,
+          "y": 1195,
           "Rotation": 0,
           "Frame": 0,
           "width": 50,
@@ -831,7 +832,7 @@
         {
           "Name": "CardPrice1",
           "x": 322,
-          "y": 1194,
+          "y": 1195,
           "Rotation": 0,
           "Frame": 0,
           "width": 50,
@@ -951,7 +952,7 @@
         {
           "Name": "CardPrice2",
           "x": 552,
-          "y": 1194,
+          "y": 1195,
           "Rotation": 0,
           "Frame": 0,
           "width": 50,

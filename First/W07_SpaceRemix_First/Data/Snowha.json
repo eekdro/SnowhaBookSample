@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -81,8 +82,8 @@
       "Obj": [
         {
           "Name": "Logo",
-          "x": 20,
-          "y": 360,
+          "x": 28,
+          "y": 366,
           "Rotation": 0,
           "Frame": 0,
           "width": 680,
@@ -201,8 +202,8 @@
         },
         {
           "Name": "BtnStartText",
-          "x": 185,
-          "y": 1010,
+          "x": 188,
+          "y": 1011,
           "Rotation": 0,
           "Frame": 0,
           "width": 350,
@@ -290,8 +291,8 @@
         },
         {
           "Name": "Head",
-          "x": 60,
-          "y": 335,
+          "x": 67,
+          "y": 340,
           "Rotation": 0,
           "Frame": 0,
           "width": 600,
@@ -399,8 +400,8 @@
         },
         {
           "Name": "StageNum0",
-          "x": 60,
-          "y": 534,
+          "x": 65,
+          "y": 538,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -420,7 +421,7 @@
         {
           "Name": "StageSize0",
           "x": 60,
-          "y": 616,
+          "y": 617,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -500,7 +501,7 @@
         {
           "Name": "StageRec0",
           "x": 60,
-          "y": 702,
+          "y": 703,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -579,8 +580,8 @@
         },
         {
           "Name": "StageNum1",
-          "x": 275,
-          "y": 534,
+          "x": 280,
+          "y": 538,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -600,7 +601,7 @@
         {
           "Name": "StageSize1",
           "x": 275,
-          "y": 616,
+          "y": 617,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -680,7 +681,7 @@
         {
           "Name": "StageRec1",
           "x": 275,
-          "y": 702,
+          "y": 703,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -759,8 +760,8 @@
         },
         {
           "Name": "StageNum2",
-          "x": 490,
-          "y": 534,
+          "x": 495,
+          "y": 538,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -780,7 +781,7 @@
         {
           "Name": "StageSize2",
           "x": 490,
-          "y": 616,
+          "y": 617,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -860,7 +861,7 @@
         {
           "Name": "StageRec2",
           "x": 490,
-          "y": 702,
+          "y": 703,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -939,8 +940,8 @@
         },
         {
           "Name": "StageNum3",
-          "x": 60,
-          "y": 794,
+          "x": 65,
+          "y": 798,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -960,7 +961,7 @@
         {
           "Name": "StageSize3",
           "x": 60,
-          "y": 876,
+          "y": 877,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1040,7 +1041,7 @@
         {
           "Name": "StageRec3",
           "x": 60,
-          "y": 962,
+          "y": 963,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1119,8 +1120,8 @@
         },
         {
           "Name": "StageNum4",
-          "x": 275,
-          "y": 794,
+          "x": 280,
+          "y": 798,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1140,7 +1141,7 @@
         {
           "Name": "StageSize4",
           "x": 275,
-          "y": 876,
+          "y": 877,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1220,7 +1221,7 @@
         {
           "Name": "StageRec4",
           "x": 275,
-          "y": 962,
+          "y": 963,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1299,8 +1300,8 @@
         },
         {
           "Name": "StageNum5",
-          "x": 490,
-          "y": 794,
+          "x": 495,
+          "y": 798,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1320,7 +1321,7 @@
         {
           "Name": "StageSize5",
           "x": 490,
-          "y": 876,
+          "y": 877,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1400,7 +1401,7 @@
         {
           "Name": "StageRec5",
           "x": 490,
-          "y": 962,
+          "y": 963,
           "Rotation": 0,
           "Frame": 0,
           "width": 170,
@@ -1568,8 +1569,8 @@
         },
         {
           "Name": "StageTitle",
-          "x": 180,
-          "y": 28,
+          "x": 187,
+          "y": 34,
           "Rotation": 0,
           "Frame": 0,
           "width": 360,
@@ -1628,8 +1629,8 @@
         },
         {
           "Name": "MovesNum",
-          "x": 180,
-          "y": 336,
+          "x": 184,
+          "y": 340,
           "Rotation": 0,
           "Frame": 0,
           "width": 90,
@@ -1668,8 +1669,8 @@
         },
         {
           "Name": "FishNum",
-          "x": 340,
-          "y": 336,
+          "x": 344,
+          "y": 339,
           "Rotation": 0,
           "Frame": 0,
           "width": 110,
@@ -1708,8 +1709,8 @@
         },
         {
           "Name": "BestNum",
-          "x": 548,
-          "y": 336,
+          "x": 552,
+          "y": 340,
           "Rotation": 0,
           "Frame": 0,
           "width": 110,
@@ -1768,8 +1769,8 @@
         },
         {
           "Name": "BtnResetText",
-          "x": 210,
-          "y": 1112,
+          "x": 213,
+          "y": 1113,
           "Rotation": 0,
           "Frame": 0,
           "width": 300,
@@ -1837,8 +1838,8 @@
         },
         {
           "Name": "Title",
-          "x": 80,
-          "y": 222,
+          "x": 89,
+          "y": 226,
           "Rotation": 0,
           "Frame": 0,
           "width": 560,
@@ -1998,7 +1999,7 @@
         {
           "Name": "MovesLabel",
           "x": 80,
-          "y": 545,
+          "y": 544,
           "Rotation": 0,
           "Frame": 0,
           "width": 560,
@@ -2017,8 +2018,8 @@
         },
         {
           "Name": "Moves",
-          "x": 80,
-          "y": 590,
+          "x": 86,
+          "y": 593,
           "Rotation": 0,
           "Frame": 0,
           "width": 560,
@@ -2038,7 +2039,7 @@
         {
           "Name": "Best",
           "x": 80,
-          "y": 700,
+          "y": 699,
           "Rotation": 0,
           "Frame": 0,
           "width": 560,
@@ -2058,7 +2059,7 @@
         {
           "Name": "Perfect",
           "x": 80,
-          "y": 748,
+          "y": 747,
           "Rotation": 0,
           "Frame": 0,
           "width": 560,
@@ -2097,8 +2098,8 @@
         },
         {
           "Name": "BtnNextText",
-          "x": 140,
-          "y": 810,
+          "x": 143,
+          "y": 811,
           "Rotation": 0,
           "Frame": 0,
           "width": 440,
@@ -2137,8 +2138,8 @@
         },
         {
           "Name": "BtnRetryText",
-          "x": 140,
-          "y": 915,
+          "x": 143,
+          "y": 917,
           "Rotation": 0,
           "Frame": 0,
           "width": 210,
@@ -2177,8 +2178,8 @@
         },
         {
           "Name": "BtnListText",
-          "x": 370,
-          "y": 915,
+          "x": 373,
+          "y": 917,
           "Rotation": 0,
           "Frame": 0,
           "width": 210,

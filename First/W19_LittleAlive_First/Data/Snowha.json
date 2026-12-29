@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -60,8 +61,8 @@
       "Obj": [
         {
           "Name": "Logo",
-          "x": 40,
-          "y": 210,
+          "x": 49,
+          "y": 214,
           "Rotation": 0,
           "Frame": 0,
           "width": 640,
@@ -80,8 +81,8 @@
         },
         {
           "Name": "Sub",
-          "x": 60,
-          "y": 320,
+          "x": 66,
+          "y": 326,
           "Rotation": 0,
           "Frame": 0,
           "width": 600,
@@ -120,8 +121,8 @@
         },
         {
           "Name": "BtnStartText",
-          "x": 210,
-          "y": 1026,
+          "x": 213,
+          "y": 1027,
           "Rotation": 0,
           "Frame": 0,
           "width": 300,
@@ -169,8 +170,8 @@
       "Obj": [
         {
           "Name": "Hint",
-          "x": 30,
-          "y": 110,
+          "x": 36,
+          "y": 116,
           "Rotation": 0,
           "Frame": 0,
           "width": 660,
@@ -209,8 +210,8 @@
         },
         {
           "Name": "BtnHomeText",
-          "x": 210,
-          "y": 1106,
+          "x": 215,
+          "y": 1110,
           "Rotation": 0,
           "Frame": 0,
           "width": 300,

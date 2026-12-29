@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 3,
@@ -132,8 +133,8 @@
         },
         {
           "Name": "TitleText",
-          "x": 40,
-          "y": 220,
+          "x": 52,
+          "y": 225,
           "Rotation": 0,
           "Frame": 0,
           "width": 640,
@@ -152,8 +153,8 @@
         },
         {
           "Name": "SubText",
-          "x": 40,
-          "y": 360,
+          "x": 45,
+          "y": 365,
           "Rotation": 0,
           "Frame": 0,
           "width": 640,
@@ -193,7 +194,7 @@
         {
           "Name": "StartText",
           "x": 160,
-          "y": 1110,
+          "y": 1109,
           "Rotation": 0,
           "Frame": 0,
           "width": 400,
@@ -421,8 +422,8 @@
         },
         {
           "Name": "NameText",
-          "x": 56,
-          "y": 846,
+          "x": 58,
+          "y": 848,
           "Rotation": 0,
           "Frame": 0,
           "width": 190,
@@ -442,7 +443,7 @@
         {
           "Name": "BodyText",
           "x": 64,
-          "y": 940,
+          "y": 942,
           "Rotation": 0,
           "Frame": 0,
           "width": 592,
@@ -481,8 +482,8 @@
         },
         {
           "Name": "ScorePop",
-          "x": 470,
-          "y": 790,
+          "x": 475,
+          "y": 795,
           "Rotation": 0,
           "Frame": 0,
           "width": 220,
@@ -631,7 +632,7 @@
         {
           "Name": "Label0",
           "x": 90,
-          "y": 530,
+          "y": 529,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -671,7 +672,7 @@
         {
           "Name": "Label1",
           "x": 90,
-          "y": 680,
+          "y": 679,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -711,7 +712,7 @@
         {
           "Name": "Label2",
           "x": 90,
-          "y": 830,
+          "y": 829,
           "Rotation": 0,
           "Frame": 0,
           "width": 540,
@@ -820,7 +821,7 @@
         {
           "Name": "TitleText",
           "x": 80,
-          "y": 380,
+          "y": 377,
           "Rotation": 0,
           "Frame": 0,
           "width": 560,
@@ -840,7 +841,7 @@
         {
           "Name": "DescText",
           "x": 100,
-          "y": 495,
+          "y": 497,
           "Rotation": 0,
           "Frame": 0,
           "width": 520,
@@ -920,7 +921,7 @@
         {
           "Name": "RetryText",
           "x": 170,
-          "y": 800,
+          "y": 799,
           "Rotation": 0,
           "Frame": 0,
           "width": 380,

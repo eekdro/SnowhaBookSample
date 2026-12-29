@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -36,7 +37,7 @@
         {
           "Name": "TitleText",
           "x": 0,
-          "y": 60,
+          "y": 57,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -116,7 +117,7 @@
         {
           "Name": "ItemName",
           "x": 160,
-          "y": 790,
+          "y": 789,
           "Rotation": 0,
           "Frame": 0,
           "width": 400,
@@ -176,7 +177,7 @@
         {
           "Name": "BtnGetText",
           "x": 225,
-          "y": 1030,
+          "y": 1028,
           "Rotation": 0,
           "Frame": 0,
           "width": 270,

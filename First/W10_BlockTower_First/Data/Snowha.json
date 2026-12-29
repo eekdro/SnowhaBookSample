@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -81,8 +82,8 @@
       "Obj": [
         {
           "Name": "TitleText",
-          "x": 0,
-          "y": 170,
+          "x": 10,
+          "y": 175,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -101,8 +102,8 @@
         },
         {
           "Name": "SubText",
-          "x": 0,
-          "y": 320,
+          "x": 6,
+          "y": 326,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -141,8 +142,8 @@
         },
         {
           "Name": "BtnStartText",
-          "x": 200,
-          "y": 932,
+          "x": 205,
+          "y": 936,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,
@@ -161,8 +162,8 @@
         },
         {
           "Name": "HintText",
-          "x": 0,
-          "y": 1075,
+          "x": 5,
+          "y": 1079,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -210,8 +211,8 @@
       "Obj": [
         {
           "Name": "Score",
-          "x": 0,
-          "y": 70,
+          "x": 10,
+          "y": 76,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -230,8 +231,8 @@
         },
         {
           "Name": "PerfectText",
-          "x": 0,
-          "y": 220,
+          "x": 8,
+          "y": 227,
           "Rotation": 0,
           "Frame": 0,
           "width": 720,
@@ -339,8 +340,8 @@
         },
         {
           "Name": "RibbonText",
-          "x": 100,
-          "y": 372,
+          "x": 105,
+          "y": 375,
           "Rotation": 0,
           "Frame": 0,
           "width": 520,
@@ -379,8 +380,8 @@
         },
         {
           "Name": "BtnResumeText",
-          "x": 200,
-          "y": 557,
+          "x": 205,
+          "y": 561,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,
@@ -419,8 +420,8 @@
         },
         {
           "Name": "BtnHomeText",
-          "x": 200,
-          "y": 707,
+          "x": 205,
+          "y": 711,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,
@@ -508,8 +509,8 @@
         },
         {
           "Name": "RibbonText",
-          "x": 100,
-          "y": 312,
+          "x": 105,
+          "y": 315,
           "Rotation": 0,
           "Frame": 0,
           "width": 520,
@@ -529,7 +530,7 @@
         {
           "Name": "ScoreLabel",
           "x": 110,
-          "y": 440,
+          "y": 439,
           "Rotation": 0,
           "Frame": 0,
           "width": 500,
@@ -548,8 +549,8 @@
         },
         {
           "Name": "ScoreNum",
-          "x": 110,
-          "y": 500,
+          "x": 118,
+          "y": 503,
           "Rotation": 0,
           "Frame": 0,
           "width": 500,
@@ -588,8 +589,8 @@
         },
         {
           "Name": "BtnRetryText",
-          "x": 200,
-          "y": 707,
+          "x": 205,
+          "y": 711,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,
@@ -628,8 +629,8 @@
         },
         {
           "Name": "BtnHomeText",
-          "x": 200,
-          "y": 842,
+          "x": 205,
+          "y": 846,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,

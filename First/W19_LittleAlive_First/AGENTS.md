@@ -27,6 +27,7 @@
   - 엔진은 "snowha/파일이름" 으로 import 하고, SnowhaEngine.js 는 항상 "snowha/SnowhaEngine.js?version=1" (다르면 엔진이 두 개로 나뉜다)
   - Paper · 오브젝트 번호는 숫자 대신 eDf, 시간 지연은 setTimeout 대신 zUpdateUtil.OnceTimer, 움직임은 DeltaTime 을 곱한다
   - 파일 이름 대소문자를 정확히 맞춘다 (서버에서는 다르면 404)
+  - Data/Snowha.json 의 "EngineVersion" 은 고치거나 다시 생성할 때도 그대로 둔다 (빠지면 예전 게임으로 취급되어 글자 위치가 달라진다)
 
 ## 서버 기능 (랭킹 · 기록 저장 · 상점 · 출석 · 우편 · 공지)
 랭킹처럼 서버가 필요한 기능은 Snowha 게임 서버로 붙인다. 브라우저 저장소(localStorage)로 흉내 내거나 서버를 따로 만들지 않는다.

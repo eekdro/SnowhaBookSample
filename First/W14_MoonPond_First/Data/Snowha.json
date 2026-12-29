@@ -1,4 +1,5 @@
 {
+  "EngineVersion": "1.1",
   "ScreenWidth": 720,
   "ScreenHeight": 1280,
   "WhiteBoxStroke": 4,
@@ -592,8 +593,8 @@
         },
         {
           "Name": "TimeText",
-          "x": 24,
-          "y": 58,
+          "x": 27,
+          "y": 60,
           "Rotation": 0,
           "Frame": 0,
           "width": 200,
@@ -652,8 +653,8 @@
         },
         {
           "Name": "ScoreText",
-          "x": 496,
-          "y": 58,
+          "x": 499,
+          "y": 60,
           "Rotation": 0,
           "Frame": 0,
           "width": 200,
@@ -692,8 +693,8 @@
         },
         {
           "Name": "PopText",
-          "x": 260,
-          "y": 200,
+          "x": 264,
+          "y": 202,
           "Rotation": 0,
           "Frame": 0,
           "width": 200,
@@ -781,7 +782,7 @@
         },
         {
           "Name": "TitleText",
-          "x": 110,
+          "x": 114,
           "y": 420,
           "Rotation": 0,
           "Frame": 0,
@@ -821,8 +822,8 @@
         },
         {
           "Name": "ScoreText",
-          "x": 110,
-          "y": 570,
+          "x": 114,
+          "y": 572,
           "Rotation": 0,
           "Frame": 0,
           "width": 500,
@@ -881,8 +882,8 @@
         },
         {
           "Name": "BtnRetryText",
-          "x": 200,
-          "y": 770,
+          "x": 203,
+          "y": 772,
           "Rotation": 0,
           "Frame": 0,
           "width": 320,
