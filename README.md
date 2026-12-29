@@ -1,8 +1,8 @@
 # SnowhaBookSample
 
-『바이브 코딩으로 게임 만들기 with Claude Code』의 **예제 묶음**과 **첫 결과**입니다.
+『바이브 코딩으로 게임 만들기 with Claude Code』의 **예제 자료**와 **첫 결과**입니다.
 
-- **예제 묶음** : 장마다 쓰는 그림과 소리. 장을 시작할 때 받습니다.
+- **예제 자료** : 장마다 쓰는 그림과 소리. 장을 시작할 때 받습니다.
 - **첫 결과** : 그 장의 첫 프롬프트를 실제로 보내서 나온 게임. 이름 뒤에 `_First`가 붙습니다. 내 결과와 견주어 보거나, 막혔을 때 여기서 이어서 합니다.
 
 ## 받는 방법
@@ -11,7 +11,7 @@
 
 아래 표에서 파일 이름을 누르면 바로 받습니다.
 
-- 예제 묶음은 `VibeGames/Assets` 폴더에 압축을 풉니다.
+- 예제 자료는 `VibeGames/Assets` 폴더에 압축을 풉니다.
 - 첫 결과는 `VibeGames` 폴더에 압축을 풉니다. 콘솔 에디터(console.snowha.com)의 [프로젝트 선택]에서 푼 폴더를 고르고 [실행]을 누릅니다.
 
 ### Git으로 한꺼번에 받기
@@ -28,7 +28,7 @@ git clone --depth 1 https://github.com/eekdro/SnowhaBookSample.git Assets
 
 ## 장마다 받는 것
 
-| 장 | 예제 묶음 | 들어 있는 것 | 첫 결과 |
+| 장 | 예제 자료 | 들어 있는 것 | 첫 결과 |
 |---|---|---|---|
 | 1장 | 없음 | | [W01_FirstScreen_First.zip](https://github.com/eekdro/SnowhaBookSample/raw/main/First/W01_FirstScreen_First.zip) · [파일 보기](First/W01_FirstScreen_First) |
 | 2장 | [W02_ReactToy.zip](https://github.com/eekdro/SnowhaBookSample/raw/main/W02_ReactToy.zip) | 로딩 화면 그림, 소리 | [W02_ReactToy_First.zip](https://github.com/eekdro/SnowhaBookSample/raw/main/First/W02_ReactToy_First.zip) · [파일 보기](First/W02_ReactToy_First) |
@@ -49,7 +49,7 @@ git clone --depth 1 https://github.com/eekdro/SnowhaBookSample.git Assets
 | 19장 | [W19_StarRoad.zip](https://github.com/eekdro/SnowhaBookSample/raw/main/W19_StarRoad.zip) | 별길 달리기의 소리, 길 검사 도구 | [W19_StarRoad_First.zip](https://github.com/eekdro/SnowhaBookSample/raw/main/First/W19_StarRoad_First.zip) · [파일 보기](First/W19_StarRoad_First) |
 | 부록 G | [부록G_내서버.zip](https://github.com/eekdro/SnowhaBookSample/raw/main/부록G_내서버.zip) | 내 서버에 올릴 때 쓰는 설정 파일과 도구 | 없음 |
 
-8장과 18장은 받을 자료가 없습니다. 9장은 예제 묶음이 곧 완성된 프로젝트입니다.
+8장과 18장은 받을 자료가 없습니다. 9장은 예제 자료가 곧 완성된 프로젝트입니다.
 
 ## 첫 결과를 볼 때
 
@@ -63,4 +63,4 @@ git clone --depth 1 https://github.com/eekdro/SnowhaBookSample.git Assets
 
 그림, 소리, 지도, 이야기, 코드까지 예제 자료는 모두 **내 게임에 넣어 쓰고, 그 게임을 공개해도 됩니다.** 광고를 붙이거나 파는 게임도 됩니다.
 
-그림과 소리를 어떻게 만들었는지는 묶음 안의 `CREDITS.txt`에 있습니다.
+그림과 소리를 어떻게 만들었는지는 폴더 안의 `CREDITS.txt`에 있습니다.

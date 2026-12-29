@@ -8,7 +8,7 @@ Modules/Option.js    : 배경음과 효과음을 켜고 끄고, 고른 것을 �
 Data/String.json     : 번역표 (한국어, 영어, 일본어)
 Papers/              : 화면 일곱 개의 코드. Pause.js 는 일시 정지, Setting.js 는 설정 화면이다. 막힐 때 참고한다
 Snowha.js            : 다른 탭으로 가거나 인터넷이 끊기면 멈추는 코드(맨 아래), 저장한 소리 설정을 읽는 코드(Init). 내 프로젝트의 파일을 덮어쓰지 말고 참고만 한다
-점검표.txt           : 올리기 전에 채운다. 다른 사람에게 부탁하면 더 좋다
+점검표.txt           : 올리기 전(15.3)과 올린 뒤(15.4)에 채운다. 다른 사람에게 부탁하면 더 좋다
 portfolio/           : 포트폴리오 예시. portfolio.html 을 브라우저로 연다
 tools/check-pond.mjs : 기본 줄과 빠른 줄의 점수를 견준다. 이 폴더에서 node tools/check-pond.mjs
 
